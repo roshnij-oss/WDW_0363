@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All Books | BookVerse</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+  <header class="navbar">
+    <a href="index.html" class="logo">Book<span>Verse</span></a>
+    <form action="products.html" class="search-bar">
+      <select aria-label="Category">
+        <option>All</option>
+        <option>Computer Science</option>
+        <option>Fiction</option>
+        <option>Self-Help</option>
+      </select>
+      <input type="text" placeholder="Search books, authors, or ISBN...">
+      <button type="submit">🔍</button>
+    </form>
+    <nav class="nav-links">
+      <a href="index.html" class="nav-item">
+        <span class="nav-small">Discover</span>
+        <span class="nav-bold">Home</span>
+      </a>
+      <a href="products.html" class="nav-item active">
+        <span class="nav-small">Browse</span>
+        <span class="nav-bold">All Books</span>
+      </a>
+      <a href="login.html" class="nav-item">
+        <span class="nav-small">Hello, Sign in</span>
+        <span class="nav-bold">Account</span>
+      </a>
+      <a href="cart.html" class="nav-item">
+        <span class="nav-small">Your</span>
+        <span class="nav-bold">Cart 🛒<span class="cart-badge">2</span></span>
+      </a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h2 class="section-title">Browse Book Catalog</h2>
+
+    <!-- Pure CSS Radio Filter Inputs -->
+    <input type="radio" name="genre" id="cat-all" checked>
+    <input type="radio" name="genre" id="cat-tech">
+    <input type="radio" name="genre" id="cat-fiction">
+    <input type="radio" name="genre" id="cat-selfhelp">
+
+    <div class="filter-controls">
+      <label for="cat-all" class="filter-label">All Books (6)</label>
+      <label for="cat-tech" class="filter-label">Computer Science</label>
+      <label for="cat-fiction" class="filter-label">Fiction &amp; Sci-Fi</label>
+      <label for="cat-selfhelp" class="filter-label">Self-Help</label>
+    </div>
+
+    <section class="product-grid">
+
+      <!-- Book 1 -->
+      <article class="book-card tech">
+        <div>
+          <div class="book-cover" style="background: linear-gradient(135deg, #0f2027, #2c5364);">
+            <span class="cover-title">CLEAN CODE</span>
+            <span class="cover-author">Robert C. Martin</span>
+          </div>
+          <span class="book-genre">Computer Science</span>
+          <h3 class="book-title">Clean Code: Agile Software Craftsmanship</h3>
+          <div class="rating">★★★★★ <span>(4,120)</span></div>
+        </div>
+        <div>
+          <div class="price-row">
+            <span class="price">₹549</span>
+            <span class="mrp">₹899</span>
+          </div>
+          <div class="card-actions">
+            <a href="cart.html" class="btn-primary">Add to Cart</a>
+            <a href="#preview-cleancode" class="btn-outline">Look Inside</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Book 2 -->
+      <article class="book-card selfhelp">
+        <div>
+          <div class="book-cover" style="background: linear-gradient(135deg, #b24592, #f15f79);">
+            <span class="cover-title">ATOMIC HABITS</span>
+            <span class="cover-author">James Clear</span>
+          </div>
+          <span class="book-genre">Self-Help</span>
+          <h3 class="book-title">Atomic Habits: Tiny Changes, Remarkable Results</h3>
+          <div class="rating">★★★★★ <span>(9,840)</span></div>
+        </div>
+        <div>
+          <div class="price-row">
+            <span class="price">₹399</span>
+            <span class="mrp">₹599</span>
+          </div>
+          <div class="card-actions">
+            <a href="cart.html" class="btn-primary">Add to Cart</a>
+            <a href="#preview-atomic" class="btn-outline">Look Inside</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Book 3 -->
+      <article class="book-card fiction">
+        <div>
+          <div class="book-cover" style="background: linear-gradient(135deg, #c31432, #240b36);">
+            <span class="cover-title">PROJECT HAIL MARY</span>
+            <span class="cover-author">Andy Weir</span>
+          </div>
+          <span class="book-genre">Fiction &amp; Sci-Fi</span>
+          <h3 class="book-title">Project Hail Mary: A Novel</h3>
+          <div class="rating">★★★★★ <span>(6,310)</span></div>
+        </div>
+        <div>
+          <div class="price-row">
+            <span class="price">₹449</span>
+            <span class="mrp">₹699</span>
+          </div>
+          <div class="card-actions">
+            <a href="cart.html" class="btn-primary">Add to Cart</a>
+            <a href="#preview-hailmary" class="btn-outline">Look Inside</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Book 4 -->
+      <article class="book-card tech">
+        <div>
+          <div class="book-cover" style="background: linear-gradient(135deg, #11998e, #38ef7d);">
+            <span class="cover-title">LET US C</span>
+            <span class="cover-author">Yashavant Kanetkar</span>
+          </div>
+          <span class="book-genre">Computer Science</span>
+          <h3 class="book-title">Let Us C: Authentic Guide to C Programming</h3>
+          <div class="rating">★★★★☆ <span>(3,490)</span></div>
+        </div>
+        <div>
+          <div class="price-row">
+            <span class="price">₹320</span>
+            <span class="mrp">₹450</span>
+          </div>
+          <div class="card-actions">
+            <a href="cart.html" class="btn-primary">Add to Cart</a>
+            <a href="#preview-cleancode" class="btn-outline">Look Inside</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Book 5 -->
+      <article class="book-card fiction">
+        <div>
+          <div class="book-cover" style="background: linear-gradient(135deg, #373b44, #4286f4);">
+            <span class="cover-title">THE ALCHEMIST</span>
+            <span class="cover-author">Paulo Coelho</span>
+          </div>
+          <span class="book-genre">Fiction &amp; Sci-Fi</span>
+          <h3 class="book-title">The Alchemist: A Fable About Following Your Dream</h3>
+          <div class="rating">★★★★★ <span>(12,100)</span></div>
+        </div>
+        <div>
+          <div class="price-row">
+            <span class="price">₹299</span>
+            <span class="mrp">₹399</span>
+          </div>
+          <div class="card-actions">
+            <a href="cart.html" class="btn-primary">Add to Cart</a>
+            <a href="#preview-hailmary" class="btn-outline">Look Inside</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Book 6 -->
+      <article class="book-card selfhelp">
+        <div>
+          <div class="book-cover" style="background: linear-gradient(135deg, #f7971e, #ffd200); color: #111;">
+            <span class="cover-title">DEEP WORK</span>
+            <span class="cover-author">Cal Newport</span>
+          </div>
+          <span class="book-genre">Self-Help</span>
+          <h3 class="book-title">Deep Work: Rules for Focused Success</h3>
+          <div class="rating">★★★★☆ <span>(5,210)</span></div>
+        </div>
+        <div>
+          <div class="price-row">
+            <span class="price">₹375</span>
+            <span class="mrp">₹550</span>
+          </div>
+          <div class="card-actions">
+            <a href="cart.html" class="btn-primary">Add to Cart</a>
+            <a href="#preview-atomic" class="btn-outline">Look Inside</a>
+          </div>
+        </div>
+      </article>
+
+    </section>
+  </main>
+
+  <!-- Pure CSS :target Modals for "Look Inside" -->
+  <div id="preview-cleancode" class="modal">
+    <div class="modal-box">
+      <a href="#" class="modal-close">&times;</a>
+      <h3>Clean Code — Chapter 1 Excerpt</h3>
+      <div class="excerpt-box">
+        "Even bad code can function. But if code isn't clean, it can bring a development organization to its knees. Every year, countless hours and significant resources are lost because of poorly written code."
+      </div>
+      <p><strong>Format:</strong> Paperback | 464 Pages | ISBN: 978-0132350884</p><br>
+      <a href="cart.html" class="btn-primary">Add to Cart - ₹549</a>
+    </div>
+  </div>
+
+  <div id="preview-atomic" class="modal">
+    <div class="modal-box">
+      <a href="#" class="modal-close">&times;</a>
+      <h3>Atomic Habits — Introduction Excerpt</h3>
+      <div class="excerpt-box">
+        "Habits are the compound interest of self-improvement. The same way that money multiplies through compound interest, the effects of your habits multiply as you repeat them."
+      </div>
+      <p><strong>Format:</strong> Paperback | 320 Pages | ISBN: 978-1847941831</p><br>
+      <a href="cart.html" class="btn-primary">Add to Cart - ₹399</a>
+    </div>
+  </div>
+
+  <div id="preview-hailmary" class="modal">
+    <div class="modal-box">
+      <a href="#" class="modal-close">&times;</a>
+      <h3>Project Hail Mary — Page 1 Excerpt</h3>
+      <div class="excerpt-box">
+        "What's two plus two? Something about the question irritates me. I'm tired. I don't want to do math. I just want to go back to sleep..."
+      </div>
+      <p><strong>Format:</strong> Paperback | 496 Pages | ISBN: 978-0593135204</p><br>
+      <a href="cart.html" class="btn-primary">Add to Cart - ₹449</a>
+    </div>
+  </div>
+
+  <footer>
+    <a href="#top" class="back-to-top">Back to top</a>
+    <div class="footer-bottom">
+      &copy; 2026 BookVerse Online Bookstore | Built with HTML5 &amp; CSS3
+    </div>
+  </footer>
+
+</body>
+</html>
