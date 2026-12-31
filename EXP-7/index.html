@@ -1,48 +1,84 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EXP-7</title>
-    <link rel="stylesheet" href="style1.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Navigation Menu</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 15px;
+    }
+    .main-box {
+      border: 1px solid #333333;
+      padding: 10px;
+    }
+    /* block for full-width header */
+    header {
+      display: block;
+      background-color: #cccccc;
+      text-align: center;
+      padding: 12px;
+      font-size: 18px;
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+    /* inline for text inside a line */
+    header span {
+      display: inline;
+      color: #d9534f;
+    }
+    /* inline-block for top navigation row */
+    .inline-menu {
+      margin-bottom: 10px;
+    }
+    .inline-menu a {
+      display: inline-block;
+      background-color: #add8e6;
+      color: #003366;
+      text-decoration: none;
+      padding: 8px 14px;
+      margin-right: 5px;
+      font-size: 14px;
+    }
+    /* float for second navigation row */
+    .float-menu a {
+      float: left;
+      background-color: #90ee90;
+      color: #004d00;
+      text-decoration: none;
+      padding: 8px 14px;
+      margin-right: 6px;
+      font-size: 14px;
+    }
+    /* clear to prevent layout overlap after floated elements */
+    .clear {
+      clear: both;
+    }
+  </style>
 </head>
 <body>
-    <header>
-        <h1>My Website</h1>
-        <p>Welcome to my webpage!</p>
-    </header>
 
-    <!-- Navigation Menu -->
-    <nav>
-        <ul>
-            <li><a href="#">Home</a></li>
-            <li><a href="#">About</a></li>
-            <li><a href="#">Services</a></li>
-            <li><a href="#">Gallery</a></li>
-            <li><a href="#">Contact</a></li>
-        </ul>
+  <div class="main-box">
+    <header>My <span>Website</span> Navigation</header>
+
+    <nav class="inline-menu">
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Services</a>
+      <a href="#">Contact</a>
     </nav>
 
-    <!-- Main Content -->
-    <div class="content">
-        <h2>Welcome to Our Website</h2>
-        <p>
-            This is a simple webpage created using HTML
-            and CSS. It demonstrates different display
-            properties and the use of float and clear.
-        </p>
+    <nav class="float-menu">
+      <a href="#">Dashboard</a>
+      <a href="#">Profile</a>
+      <a href="#">Messages</a>
+      <a href="#">Logout</a>
+    </nav>
 
-        
-    </div>
-
-    
-    <!-- Clear Property -->
     <div class="clear"></div>
-
-    <footer>
-        <p>© 2026 My Website. All Rights Reserved.</p>
-    </footer>
-
+  </div>
 
 </body>
 </html>
