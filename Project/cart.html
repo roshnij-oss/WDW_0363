@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Cart | BookVerse</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+  <header class="navbar">
+    <a href="index.html" class="logo">Book<span>Verse</span></a>
+    <form action="products.html" class="search-bar">
+      <input type="text" placeholder="Search books, authors, or ISBN...">
+      <button type="submit">🔍</button>
+    </form>
+    <nav class="nav-links">
+      <a href="index.html" class="nav-item">
+        <span class="nav-small">Discover</span>
+        <span class="nav-bold">Home</span>
+      </a>
+      <a href="products.html" class="nav-item">
+        <span class="nav-small">Browse</span>
+        <span class="nav-bold">All Books</span>
+      </a>
+      <a href="login.html" class="nav-item">
+        <span class="nav-small">Hello, Sign in</span>
+        <span class="nav-bold">Account</span>
+      </a>
+      <a href="cart.html" class="nav-item active">
+        <span class="nav-small">Your</span>
+        <span class="nav-bold">Cart 🛒<span class="cart-badge">2</span></span>
+      </a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="cart-layout">
+
+      <!-- Left: Cart Items Table -->
+      <section class="cart-box">
+        <h2>Shopping Cart</h2>
+        <table class="cart-table">
+          <thead>
+            <tr>
+              <th>Book Details</th>
+              <th>Format</th>
+              <th>Qty</th>
+              <th>Price</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                <strong>Clean Code: Agile Software Craftsmanship</strong><br>
+                <span class="nav-small" style="color:#555;">by Robert C. Martin</span><br>
+                <span class="in-stock">In Stock — Eligible for FREE Delivery</span><br>
+                <label style="font-size:12px;"><input type="checkbox"> This is a gift</label>
+              </td>
+              <td>Paperback</td>
+              <td><input type="number" value="1" min="1" max="10" class="qty-input" aria-label="Quantity"></td>
+              <td><strong>₹549</strong></td>
+            </tr>
+            <tr>
+              <td>
+                <strong>Atomic Habits: Tiny Changes, Remarkable Results</strong><br>
+                <span class="nav-small" style="color:#555;">by James Clear</span><br>
+                <span class="in-stock">In Stock — Eligible for FREE Delivery</span><br>
+                <label style="font-size:12px;"><input type="checkbox"> This is a gift</label>
+              </td>
+              <td>Paperback</td>
+              <td><input type="number" value="1" min="1" max="10" class="qty-input" aria-label="Quantity"></td>
+              <td><strong>₹399</strong></td>
+            </tr>
+          </tbody>
+        </table>
+        <p style="text-align:right; margin-top:15px; font-size:17px;">
+          Subtotal (2 items): <strong>₹948</strong>
+        </p>
+      </section>
+
+      <!-- Right: Order Summary -->
+      <aside class="summary-box">
+        <p class="in-stock" style="margin-bottom:10px;">✔ Your order qualifies for FREE Delivery.</p>
+        <div class="summary-row">
+          <span>Items (2):</span>
+          <span>₹948</span>
+        </div>
+        <div class="summary-row">
+          <span>Delivery:</span>
+          <span>₹0</span>
+        </div>
+        <div class="summary-row summary-total">
+          <span>Order Total:</span>
+          <span>₹948</span>
+        </div>
+        <br>
+        <a href="#order-placed" class="btn-primary" style="width:100%; text-align:center;">Proceed to Buy</a>
+        <br><br>
+        <a href="products.html" class="btn-outline" style="display:block; text-align:center; padding:8px; border-radius:20px; font-size:13px;">Continue Shopping</a>
+      </aside>
+
+    </div>
+  </main>
+
+  <!-- Order Confirmation Modal -->
+  <div id="order-placed" class="modal">
+    <div class="modal-box" style="text-align:center;">
+      <a href="#" class="modal-close">&times;</a>
+      <h2 style="color:#007600;">✔ Order Placed Successfully!</h2>
+      <p style="margin:12px 0;">Thank you for shopping with <strong>BookVerse</strong>. Your books will be delivered within 2–3 business days.</p>
+      <a href="index.html" class="btn-primary">Back to Home</a>
+    </div>
+  </div>
+
+  <footer>
+    <a href="#top" class="back-to-top">Back to top</a>
+    <div class="footer-bottom">
+      &copy; 2026 BookVerse Online Bookstore | Built with HTML5 &amp; CSS3
+    </div>
+  </footer>
+
+</body>
+</html>
