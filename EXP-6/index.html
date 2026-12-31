@@ -1,44 +1,95 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EXP-6</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopEasy - Product Page</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      margin: 0;
+      padding: 0;
+    }
+    .header {
+      background-color: #222222;
+      color: #ffffff;
+      text-align: center;
+      padding: 15px 0;
+      font-size: 24px;
+      font-weight: bold;
+    }
+    .product-container {
+      background-color: #ffffff;
+      width: 350px;
+      margin: 30px auto;
+      padding: 20px;
+      border: 1px solid #dddddd;
+      border-radius: 6px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+    .product-image {
+      width: 100%;
+      height: 220px;
+      object-fit: contain;
+      display: block;
+      margin-bottom: 15px;
+      border: 1px solid #eeeeee;
+    }
+    .product-title {
+      font-size: 18px;
+      font-weight: bold;
+      color: #222222;
+      margin: 0 0 8px 0;
+    }
+    .product-desc {
+      font-size: 13px;
+      color: #666666;
+      margin: 0 0 12px 0;
+    }
+    .price-box {
+      margin-bottom: 15px;
+    }
+    .current-price {
+      color: #2e7d32;
+      font-weight: bold;
+      font-size: 16px;
+      margin-right: 8px;
+    }
+    .old-price {
+      color: #888888;
+      text-decoration: line-through;
+      font-size: 14px;
+    }
+    .add-btn {
+      width: 100%;
+      background-color: #007bff;
+      color: #ffffff;
+      border: none;
+      padding: 12px;
+      font-size: 15px;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    .add-btn:hover {
+      background-color: #0056b3;
+    }
+  </style>
 </head>
 <body>
-    
-<header>
-        <h1>My Online Store</h1>
-        <p>Find the best products at the best prices!</p>
-    </header>
 
-    <div class="product-container">
+  <div class="header">ShopEasy</div>
 
-        <div class="product-image">
-            <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcR8l20HERtp1mFTWF4b0BrqPnoHSNRNp-OgQVaeaLlfs85gf9hyw-6NN1MKSJcVIHQuaUcrbaP7WaXkahYVmU2m_MlRuLfS4QqN-mhtnTeHkHDoEY9KjtCGWJ8bR9bf3XU6FtkQeA&usqp=CAc"
-                 alt="T-shirt">
-        </div>
-
-        <div class="product-details">
-            <h2>Modern T-Shirts</h2>
-
-            <p class="description">
-                Men's Regular Fit T-Shirt Zip Neck Texture Self Design Cotton Blend Tshirts
-            </p>
-
-            <h3 class="price">₹500</h3>
-
-            <p class="availability">In Stock</p>
-
-            <button>Add to Cart</button>
-        </div>
-
+  <div class="product-container">
+    <img src="tshirt.jpg" alt="Classic Cotton T-Shirt" class="product-image">
+    <h2 class="product-title">Classic Cotton T-Shirt</h2>
+    <p class="product-desc">Soft, breathable cotton. Regular fit. Available in multiple colors.</p>
+    <div class="price-box">
+      <span class="current-price">₹799</span>
+      <span class="old-price">₹1,199</span>
     </div>
-
-    <footer>
-        <p>© 2026 My Online Store. All Rights Reserved.</p>
-    </footer>
+    <button class="add-btn">Add to Cart</button>
+  </div>
 
 </body>
 </html>
