@@ -3,195 +3,410 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Catalog &amp; Search | BookVerse</title>
+  <title>Interactive Theme Catalog | BookVerse</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body id="top">
+<body>
 
-  <div class="top-ribbon">
-    Click ♡ on any book to save to your Wishlist &bull; Use Quick Search chips to jump directly to a title
-  </div>
+  <!-- Pure CSS Theme Switcher Radios -->
+  <input type="radio" name="atmosphere" id="t-all" class="theme-radio" checked>
+  <input type="radio" name="atmosphere" id="t-romance" class="theme-radio">
+  <input type="radio" name="atmosphere" id="t-cliff" class="theme-radio">
+  <input type="radio" name="atmosphere" id="t-lake" class="theme-radio">
+  <input type="radio" name="atmosphere" id="t-galaxy" class="theme-radio">
+  <input type="radio" name="atmosphere" id="t-botanical" class="theme-radio">
+  <input type="radio" name="atmosphere" id="t-library" class="theme-radio">
 
-  <header class="navbar">
-    <a href="index.html" class="logo">Book<span>Verse</span></a>
+  <div class="catalog-shell">
 
-    <form action="#book-clean-code" class="search-bar">
-      <input type="text" list="catalog-search-list" placeholder="Type book or author (e.g. Clean Code, Andy Weir)..." aria-label="Search catalog">
-      <datalist id="catalog-search-list">
-        <option value="Clean Code — Robert C. Martin">
-        <option value="The Pragmatic Programmer — Andrew Hunt">
-        <option value="Atomic Habits — James Clear">
-        <option value="Deep Work — Cal Newport">
-        <option value="Project Hail Mary — Andy Weir">
-        <option value="The Alchemist — Paulo Coelho">
-        <option value="Let Us C — Yashavant Kanetkar">
-        <option value="GATE CS &amp; IT Guide — Made Easy">
-      </datalist>
-      <button type="submit">Find Match</button>
-    </form>
+    <header class="navbar">
+      <a href="index.html" class="brand-logo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+          <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+        </svg>
+        BookVerse
+      </a>
 
-    <nav class="nav-links">
-      <a href="index.html" class="nav-item">Home</a>
-      <a href="products.html" class="nav-item active">Catalog</a>
-      <a href="#feedback-modal" class="nav-item">+ Feedback</a>
-      <a href="login.html" class="nav-item">Sign In</a>
-      <a href="cart.html" class="nav-item">Cart <span class="cart-badge">2</span></a>
-    </nav>
-  </header>
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="products.html" class="nav-link active">Catalog</a>
+        <a href="#feedback-modal" class="nav-link">💬 Feedback</a>
+      </nav>
 
-  <main class="container">
-    <div class="section-header">
-      <div>
-        <h2>Curated Book Catalog</h2>
-        <p>Filter by academic discipline or jump directly to matching titles</p>
+      <div class="header-right">
+        <form action="#book-hitch" class="search-pill">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+          <input type="text" list="catalog-list" placeholder="Search title or author...">
+          <datalist id="catalog-list">
+            <option value="The Unexpected Hitch — Sarah Jane Peterson">
+            <option value="Love Under Sakura Skies — Hana Takahashi">
+            <option value="The Night Circus — Erin Morgenstern">
+            <option value="The Starless Sea — Erin Morgenstern">
+            <option value="A Thousand Splendid Suns — Khaled Hosseini">
+            <option value="Comet Over Silver Lake — Julian Vance">
+            <option value="Project Hail Mary — Andy Weir">
+            <option value="Dune — Frank Herbert">
+            <option value="Atomic Habits — James Clear">
+            <option value="Clean Code — Robert C. Martin">
+          </datalist>
+        </form>
+
+        <a href="login.html" class="icon-btn" title="Account" aria-label="Account">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>
+          </svg>
+        </a>
+
+        <a href="cart.html" class="icon-btn" title="Reading Bag" aria-label="Cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+          </svg>
+          <span class="badge-dot">2</span>
+        </a>
       </div>
-      <a href="#feedback-modal" class="btn-outline">Write a Book Review</a>
-    </div>
+    </header>
 
-    <!-- Pure CSS Classification Radio Controls -->
-    <input type="radio" name="category" id="f-all" class="filter-radio" checked>
-    <input type="radio" name="category" id="f-cs" class="filter-radio">
-    <input type="radio" name="category" id="f-fiction" class="filter-radio">
-    <input type="radio" name="category" id="f-selfhelp" class="filter-radio">
-    <input type="radio" name="category" id="f-exam" class="filter-radio">
-
-    <div class="catalog-toolbar">
-      <div class="filter-controls">
-        <label for="f-all" class="filter-label">All Books (8)</label>
-        <label for="f-cs" class="filter-label">Computer Science (2)</label>
-        <label for="f-fiction" class="filter-label">Fiction &amp; Sci-Fi (2)</label>
-        <label for="f-selfhelp" class="filter-label">Self-Growth &amp; Focus (2)</label>
-        <label for="f-exam" class="filter-label">Engineering &amp; Exam Prep (2)</label>
+    <main class="container">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:20px;">
+        <div>
+          <h2 style="font-size:30px;">Choose Your Reading Atmosphere</h2>
+          <p style="font-size:14px; opacity:0.85;">Select any filter below—the entire room transforms to match the mood of the books</p>
+        </div>
+        <a href="#feedback-modal" class="btn-primary">+ Add Review</a>
       </div>
 
-      <div class="quick-search-strip">
-        <strong>Instant Match Jump:</strong>
-        <a href="#book-clean-code" class="quick-chip">Clean Code</a>
-        <a href="#book-pragmatic" class="quick-chip">Pragmatic Programmer</a>
-        <a href="#book-atomic-habits" class="quick-chip">Atomic Habits</a>
-        <a href="#book-deep-work" class="quick-chip">Deep Work</a>
-        <a href="#book-hail-mary" class="quick-chip">Project Hail Mary</a>
-        <a href="#book-alchemist" class="quick-chip">The Alchemist</a>
-        <a href="#book-let-us-c" class="quick-chip">Let Us C</a>
-        <a href="#book-gate" class="quick-chip">GATE CS Guide</a>
+      <!-- Atmosphere Theme Switcher Bar -->
+      <div class="atmosphere-bar">
+        <div class="atmosphere-pills">
+          <label for="t-all" class="theme-pill">✨ All Worlds (10)</label>
+          <label for="t-romance" class="theme-pill">🌸 Cherry Blossom Romance</label>
+          <label for="t-cliff" class="theme-pill">🌙 Mountain Cliff &amp; Moon</label>
+          <label for="t-lake" class="theme-pill">☄️ Lakeside Comet &amp; Stars</label>
+          <label for="t-galaxy" class="theme-pill">🌌 Deep Nebula Galaxy</label>
+          <label for="t-botanical" class="theme-pill">🌿 Botanical Self-Growth</label>
+          <label for="t-library" class="theme-pill">🏛️ Grand Library &amp; CS</label>
+        </div>
+        <div style="font-size:12px; color:#666;">
+          <strong>Tip:</strong> Click any book cover or <em>✨ Quote</em> button to open an animated literary quote!
+        </div>
       </div>
-    </div>
 
-    <!-- Classified 8-Book Grid -->
-    <section class="product-grid">
+      <!-- 10 Classified Atmospheric Books -->
+      <section class="book-grid">
 
-      <!-- 1. Clean Code -->
-      <article id="book-clean-code" class="book-card cs">
-        <input type="checkbox" id="w1" class="wish-checkbox">
-        <label for="w1" class="wish-btn" title="Add to Wishlist"></label>
-        <div>
-          <div class="cover-stage">
-            <div class="published-cover" style="background:#f8f9fa; border-top: 14px solid #1b4965; padding:12px;">
-              <div style="font-size:8px; letter-spacing:1.2px; color:#555; font-weight:700;">ROBERT C. MARTIN SERIES</div>
-              <div>
-                <div style="font-size:21px; font-weight:800; color:#1b4965; line-height:1.05;">Clean<br>Code</div>
-                <div style="font-size:8px; color:#444; margin-top:4px;">Agile Software Craftsmanship</div>
-              </div>
-              <div style="background:#1b4965; color:#fff; font-size:8px; padding:4px 6px;">Prentice Hall</div>
+        <!-- Romance 1 -->
+        <article id="book-hitch" class="book-card romance">
+          <input type="checkbox" id="c1" class="wish-input" checked>
+          <label for="c1" class="wish-heart"></label>
+          <div>
+            <div class="cover-frame">
+              <a href="#q-romance1" class="book-cover" style="background:linear-gradient(160deg,#ffe5ec,#ff8fa3); color:#4a1525; padding:14px 10px; text-align:center;">
+                <div style="font-size:8px; font-weight:700;">SAKURA ROMANCE</div>
+                <div style="font-size:17px; font-weight:800; line-height:1.1;">THE<br>UNEXPECTED<br>HITCH</div>
+                <div style="font-size:8px; font-weight:700;">Sarah Jane Peterson</div>
+              </a>
+            </div>
+            <h3 class="book-title"><a href="#q-romance1">The Unexpected Hitch</a></h3>
+            <p class="book-author">Sarah Jane Peterson &bull; Love Story</p>
+            <div class="book-price">₹380 <span>₹550</span></div>
+          </div>
+          <div>
+            <div class="card-btns">
+              <a href="cart.html" class="btn-primary">🛒 Add</a>
+              <a href="#q-romance1" class="btn-outline">✨ Quote</a>
+            </div>
+            <div class="card-footer-tools">
+              <a href="#feedback-modal">💬 Review</a>
+              <a href="#report-modal">⚑ Report</a>
             </div>
           </div>
-          <div class="book-meta"><span>Computer Science</span><span class="format-badge">Paperback</span></div>
-          <h3 class="book-title">Clean Code</h3>
-          <p class="book-author">Robert C. Martin</p>
-          <div class="rating">★★★★★ <span>(4,120)</span></div>
-        </div>
-        <div>
-          <div class="price-row"><span class="price">₹549</span><span class="mrp">₹899</span></div>
-          <div class="card-actions">
-            <a href="cart.html" class="btn-primary">Add to Bag</a>
-            <a href="#preview-cleancode" class="btn-outline">Look Inside</a>
-          </div>
-          <div class="card-utility-links">
-            <a href="#feedback-modal">+ Review</a>
-            <a href="#report-modal">⚑ Report Issue</a>
-          </div>
-        </div>
-      </article>
+        </article>
 
-      <!-- 2. The Pragmatic Programmer -->
-      <article id="book-pragmatic" class="book-card cs">
-        <input type="checkbox" id="w2" class="wish-checkbox">
-        <label for="w2" class="wish-btn" title="Add to Wishlist"></label>
-        <div>
-          <div class="cover-stage">
-            <div class="published-cover" style="background:#263238; color:#fff; border-bottom:14px solid #ff7043; padding:12px;">
-              <div style="font-size:7px; letter-spacing:1px; color:#ffab91;">20TH ANNIVERSARY EDITION</div>
-              <div>
-                <div style="font-size:16px; font-weight:700; line-height:1.15;">The Pragmatic Programmer</div>
-                <div style="font-size:8px; color:#cfd8dc; margin-top:4px;">Your Journey to Mastery</div>
-              </div>
-              <div style="font-size:8px; color:#ffab91;">Hunt &amp; Thomas &bull; Addison-Wesley</div>
+        <!-- Romance 2 -->
+        <article id="book-sakura" class="book-card romance">
+          <input type="checkbox" id="c2" class="wish-input">
+          <label for="c2" class="wish-heart"></label>
+          <div>
+            <div class="cover-frame">
+              <a href="#q-romance2" class="book-cover" style="background:linear-gradient(180deg,#ffccd5,#c9184a); color:#fff; padding:14px 10px; text-align:center;">
+                <div style="font-size:8px; letter-spacing:1px;">KYOTO LOVE TALE</div>
+                <div style="font-family:'Playfair Display',serif; font-size:18px; font-weight:700;">Love Under<br>Sakura Skies</div>
+                <div style="font-size:8px;">Hana Takahashi</div>
+              </a>
+            </div>
+            <h3 class="book-title"><a href="#q-romance2">Love Under Sakura Skies</a></h3>
+            <p class="book-author">Hana Takahashi &bull; Cherry Blossom Fiction</p>
+            <div class="book-price">₹410 <span>₹599</span></div>
+          </div>
+          <div>
+            <div class="card-btns">
+              <a href="cart.html" class="btn-primary">🛒 Add</a>
+              <a href="#q-romance2" class="btn-outline">✨ Quote</a>
+            </div>
+            <div class="card-footer-tools">
+              <a href="#feedback-modal">💬 Review</a>
+              <a href="#report-modal">⚑ Report</a>
             </div>
           </div>
-          <div class="book-meta"><span>Computer Science</span><span class="format-badge">Hardcover</span></div>
-          <h3 class="book-title">The Pragmatic Programmer</h3>
-          <p class="book-author">David Thomas, Andrew Hunt</p>
-          <div class="rating">★★★★★ <span>(3,890)</span></div>
-        </div>
-        <div>
-          <div class="price-row"><span class="price">₹699</span><span class="mrp">₹1,099</span></div>
-          <div class="card-actions">
-            <a href="cart.html" class="btn-primary">Add to Bag</a>
-            <a href="#preview-cleancode" class="btn-outline">Look Inside</a>
-          </div>
-          <div class="card-utility-links">
-            <a href="#feedback-modal">+ Review</a>
-            <a href="#report-modal">⚑ Report Issue</a>
-          </div>
-        </div>
-      </article>
+        </article>
 
-      <!-- 3. Atomic Habits -->
-      <article id="book-atomic-habits" class="book-card selfhelp">
-        <input type="checkbox" id="w3" class="wish-checkbox" checked>
-        <label for="w3" class="wish-btn" title="Add to Wishlist"></label>
-        <div>
-          <div class="cover-stage">
-            <div class="published-cover" style="background:#fbf8f1; border:1px solid #e5dec9; padding:14px 12px; text-align:center;">
-              <div style="font-size:7px; color:#b8860b; font-weight:700;">#1 NYT BESTSELLER</div>
-              <div>
-                <div style="font-family:'Playfair Display',serif; font-size:21px; font-weight:700; color:#1c1b18; line-height:1.05;">Atomic<br>Habits</div>
-                <div style="width:28px; height:2px; background:#d49a35; margin:6px auto;"></div>
-                <div style="font-size:7.5px; color:#555;">Tiny Changes, Remarkable Results</div>
-              </div>
-              <div style="font-size:9px; font-weight:700; color:#1c1b18;">JAMES CLEAR &bull; AVERY</div>
+        <!-- Mountain Cliff 1 -->
+        <article id="book-circus" class="book-card cliff">
+          <input type="checkbox" id="c3" class="wish-input">
+          <label for="c3" class="wish-heart"></label>
+          <div>
+            <div class="cover-frame">
+              <a href="#q-cliff1" class="book-cover" style="background:radial-gradient(circle at 70% 25%,#f4d35e 0%,#1b263b 65%); color:#fff; padding:14px 10px; text-align:center;">
+                <div style="font-size:8px; color:#f4d35e;">MOONLIT FANTASY</div>
+                <div style="font-family:'Playfair Display',serif; font-size:18px; font-weight:700;">THE NIGHT<br>CIRCUS</div>
+                <div style="font-size:8px;">Erin Morgenstern</div>
+              </a>
+            </div>
+            <h3 class="book-title"><a href="#q-cliff1">The Night Circus</a></h3>
+            <p class="book-author">Erin Morgenstern &bull; Starlit Fantasy</p>
+            <div class="book-price">₹460 <span>₹699</span></div>
+          </div>
+          <div>
+            <div class="card-btns">
+              <a href="cart.html" class="btn-primary">🛒 Add</a>
+              <a href="#q-cliff1" class="btn-outline">✨ Quote</a>
+            </div>
+            <div class="card-footer-tools">
+              <a href="#feedback-modal">💬 Review</a>
+              <a href="#report-modal">⚑ Report</a>
             </div>
           </div>
-          <div class="book-meta"><span>Self-Growth</span><span class="format-badge">Hardcover</span></div>
-          <h3 class="book-title">Atomic Habits</h3>
-          <p class="book-author">James Clear</p>
-          <div class="rating">★★★★★ <span>(9,840)</span></div>
-        </div>
-        <div>
-          <div class="price-row"><span class="price">₹399</span><span class="mrp">₹599</span></div>
-          <div class="card-actions">
-            <a href="cart.html" class="btn-primary">Add to Bag</a>
-            <a href="#preview-atomic" class="btn-outline">Look Inside</a>
-          </div>
-          <div class="card-utility-links">
-            <a href="#feedback-modal">+ Review</a>
-            <a href="#report-modal">⚑ Report Issue</a>
-          </div>
-        </div>
-      </article>
+        </article>
 
-      <!-- 4. Deep Work -->
-      <article id="book-deep-work" class="book-card selfhelp">
-        <input type="checkbox" id="w4" class="wish-checkbox">
-        <label for="w4" class="wish-btn" title="Add to Wishlist"></label>
-        <div>
-          <div class="cover-stage">
-            <div class="published-cover" style="background:#f4d35e; color:#0d3b66; padding:14px 12px; text-align:center;">
-              <div style="font-size:8px; font-weight:800; letter-spacing:1px;">CAL NEWPORT</div>
-              <div>
-                <div style="font-size:23px; font-weight:900; line-height:1.0;">DEEP<br>WORK</div>
-                <div style="font-size:7.5px; margin-top:6px; font-weight:600;">Rules for Focused Success in a Distracted World</div>
-              </div>
-              <div style="font-size:8px; font-weight:700;">PIATKUS BOOKS</div>
-            </div>
-          </div>
+        <!-- Mountain Cliff 2 -->
+        <article id="book-starless" class="book-card cliff">
+          <input type="checkbox" id="c4" class="wish-input">
+          <label for="c4" class="wish-heart"></label>
+          <div>
+            <div class="cover-frame">
+              <a href="#q-cliff1" class="book-cover" style="background:linear-gradient(180deg,#0d1b2a,#415a77); color:#f4d35e; padding:14px 10px; text-align:center;">
+                <div style="font-size:8px; letter-spacing:1px;">CLIFFSIDE WONDER</div>
+THE STARLESS
+SEA
+Erin Morgenstern
+
+
+The Starless Sea
+Erin Morgenstern • Midnight Fiction
+₹490 ₹750
+
+
+
+🛒 Add
+✨ Quote
+
+
+💬 Review
+⚑ Report
+
+
+LAKESIDE EDITION
+Comet Over
+Silver Lake
+Julian Vance
+
+
+<a
+href="#q-lake1">Comet Over Silver Lake
+Julian Vance • Poetic Fiction
+₹365 ₹520
+
+
+
+🛒 Add
+✨ Quote
+
+
+💬 Review
+⚑ Report
+
+
+GALAXY SCI-FI
+PROJECT
+HAIL MARY
+Andy Weir
+
+
+Project Hail Mary
+Andy Weir • Deep Space
+₹449 ₹699
+
+
+
+🛒 Add
+✨ Quote
+
+
+💬 Review
+⚑ Report
+
+
+FRANK HERBERT
+DUNE
+ACE SCIENCE FICTION
+
+
+Dune
+Frank Herbert • Cosmic Epic
+₹499 ₹799
+
+
+
+🛒 Add
+✨ Quote
+
+
+💬 Review
+⚑ Report
+
+
+#1 BESTSELLER
+Atomic
+Habits
+JAMES CLEAR
+
+
+Atomic Habits
+James Clear • Daily Growth
+₹399 ₹599
+
+
+
+🛒 Add
+✨ Quote
+
+
+💬 Review
+⚑ Report
+
+
+PRENTICE HALL
+Clean
+Code
+Robert C. Martin
+
+
+Clean Code
+Robert C. Martin • Software Craft
+₹549 ₹899
+
+
+
+🛒 Add
+✨ Quote
+
+
+💬 Review
+⚑ Report
+
+
+20TH EDITION
+The Pragmatic Programmer
+Addison-Wesley
+
+
+The Pragmatic Programmer
+Andrew Hunt, David Thomas
+₹699 ₹1,099
+
+
+
+🛒 Add
+✨ Quote
+
+
+💬 Review
+⚑ Report
+
+
+© 2026 BookVerse Literary Dreamscapes • Built with Pure HTML5 & CSS3
+×
+🌸 CHERRY BLOSSOM ROMANCE
+The Unexpected Hitch
+
+"Some love stories don't arrive with fireworks—they drift in quietly, like cherry blossoms landing on an open page."
+
+Add to Bag — ₹380
+
+×
+🌸 KYOTO SAKURA STORY
+Love Under Sakura Skies
+
+"Every spring the petals fell along the river road, reminding us that even fleeting moments can last a lifetime."
+
+Add to Bag — ₹410
+
+×
+🌙 MOUNTAIN CLIFF & MOON
+The Night Circus
+
+"You may tell a tale that takes up residence in someone's soul, becomes their blood and self and purpose."
+
+Add to Bag — ₹460
+
+×
+☄️ LAKESIDE COMET
+Comet Over Silver Lake
+
+"We sat on the cool grass beside the water, watching a silver comet stitch a wish across the midnight sky."
+
+Add to Bag — ₹365
+
+×
+🌌 DEEP NEBULA GALAXY
+Project Hail Mary
+
+"Across light-years of silence, two minds discovered that curiosity is the universal language of the stars."
+
+Add to Bag — ₹449
+
+×
+🌿 BOTANICAL GROWTH
+Atomic Habits
+
+"You do not rise to the level of your goals. You fall to the level of your systems."
+
+Add to Bag — ₹399
+
+×
+🏛️ GRAND LIBRARY & CS
+Clean Code
+
+"Truth can only be found in one place: the code."
+
+Add to Bag — ₹549
+
+×
+Share Reader Feedback
+
+Book Title
+The Unexpected Hitch
+The Night Circus
+Project Hail Mary
+Clean Code
+
+
+Your Review
+Post Feedback
+
+
+×
+Report Listing Issue
+
+Issue Type
+Incorrect Edition / ISBN
+Pricing Error
+Print Quality Concern
+
+
+Details
+Submit Report
