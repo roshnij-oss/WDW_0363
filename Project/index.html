@@ -3,216 +3,279 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>BookVerse — Curated Bookstore</title>
+  <title>BookVerse — Cherry Blossom &amp; Storybook Edition</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body id="top">
+<body>
 
-  <div class="top-ribbon">
-    Free Campus Delivery on Orders Above ₹499 &bull; Student ID Extra 10% Off
+  <!-- Floating Cherry Blossom Petals -->
+  <div class="sakura-layer" aria-hidden="true">
+    <div class="petal"></div><div class="petal"></div><div class="petal"></div>
+    <div class="petal"></div><div class="petal"></div><div class="petal"></div>
+    <div class="petal"></div>
   </div>
 
   <!-- Header -->
   <header class="navbar">
-    <a href="index.html" class="logo">Book<span>Verse</span></a>
+    <a href="index.html" class="brand-logo">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+        <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+      </svg>
+      BookVerse
+    </a>
 
-    <form action="products.html" method="get" class="search-bar">
-      <input type="text" list="book-list" placeholder="Search title, author, or genre (e.g. Clean Code)...">
-      <datalist id="book-list">
-        <option value="Clean Code — Robert C. Martin">
-        <option value="Atomic Habits — James Clear">
-        <option value="Project Hail Mary — Andy Weir">
-        <option value="Let Us C — Yashavant Kanetkar">
-        <option value="The Pragmatic Programmer — Andrew Hunt">
-        <option value="Deep Work — Cal Newport">
-      </datalist>
-      <button type="submit">Search</button>
-    </form>
+    <nav class="nav-menu">
+      <div class="dropdown">
+        <a href="products.html" class="nav-link">
+          Genres
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+        </a>
+        <div class="dropdown-menu">
+          <a href="products.html">🌸 All Curated Books</a>
+          <a href="products.html">💕 Romance &amp; Love Stories</a>
+          <a href="products.html">✨ Fantasy &amp; Dystopian</a>
+          <a href="products.html">💻 Computer Science</a>
+          <a href="products.html">🌱 Self-Growth &amp; Healing</a>
+        </div>
+      </div>
 
-    <nav class="nav-links">
-      <a href="index.html" class="nav-item active">Home</a>
-      <a href="products.html" class="nav-item">Catalog</a>
-      <a href="products.html#wishlist-guide" class="nav-item">Wishlist ♡</a>
-      <a href="login.html" class="nav-item">Sign In</a>
-      <a href="cart.html" class="nav-item">Cart <span class="cart-badge">2</span></a>
+      <a href="products.html" class="nav-link">Catalog</a>
+      <a href="#quote-shatter" class="nav-link">Famous Quotes ✨</a>
     </nav>
+
+    <div class="header-right">
+      <form action="products.html" method="get" class="search-pill">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+        </svg>
+        <input type="text" list="sakura-books" placeholder="Search books, romance, quotes...">
+        <datalist id="sakura-books">
+          <option value="Shatter Me — Tahereh Mafi">
+          <option value="Twisted Games — Ana Huang">
+          <option value="You've Reached Sam — Dustin Thao">
+          <option value="Before the Coffee Gets Cold — Toshikazu Kawaguchi">
+          <option value="Clean Code — Robert C. Martin">
+          <option value="Atomic Habits — James Clear">
+        </datalist>
+      </form>
+
+      <a href="login.html" class="icon-btn" title="Account" aria-label="Account">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>
+        </svg>
+      </a>
+
+      <a href="cart.html" class="icon-btn" title="Reading Bag" aria-label="Cart">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+          <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+        </svg>
+        <span class="badge-dot">2</span>
+      </a>
+    </div>
   </header>
-
-  <!-- Sub-Navigation -->
-  <div class="sub-nav">
-    <a href="products.html">All Curated Books</a>
-    <a href="products.html#book-clean-code">Computer Science</a>
-    <a href="products.html#book-atomic-habits">Self-Growth</a>
-    <a href="products.html#book-hail-mary">Sci-Fi &amp; Fiction</a>
-    <a href="products.html#feedback-section">Reader Reviews</a>
-  </div>
-
-  <!-- Hero Section -->
-  <section class="hero">
-    <span class="hero-tag">Autumn / Winter Reading Edit 2026</span>
-    <h1>Stories &amp; Systems Worth Keeping on Your Shelf.</h1>
-    <p>Thoughtfully curated engineering classics, modern fiction, and habit-building reads delivered straight to your hostel or doorstep.</p>
-    <a href="products.html" class="btn-primary">Browse the Collection</a>
-  </section>
 
   <main class="container">
 
-    <!-- Curated Reading Moods -->
-    <div class="section-header">
-      <div>
-        <h2>Shop by Reading Mood</h2>
-        <p>Organized by discipline and reading goals</p>
-      </div>
-      <a href="products.html" class="btn-outline">View All Categories &rarr;</a>
-    </div>
+    <!-- 3D Auto-Changing Storybook Hero Stage -->
+    <section class="hero-3d-stage" aria-label="Featured Reading Scenes">
 
-    <section class="mood-grid">
-      <div class="mood-card">
-        <span class="mood-pill">01 &bull; Software Craft</span>
-        <h3>Computer Science</h3>
-        <p>Clean architecture, algorithms, C programming, and system design.</p>
-        <a href="products.html">Explore Shelf &rarr;</a>
+      <!-- Scene 1: 3D Library Stack of Books -->
+      <div class="scene-slide scene-1">
+        <div class="scene-copy">
+          <span class="scene-tag">Scene I &bull; The Midnight Library</span>
+          <h1>Step Inside a 3D Stack of Unforgettable Stories.</h1>
+          <p>Click any book cover below to reveal animated passages from beloved romance, fantasy, and engineering classics.</p>
+          <a href="products.html" class="btn-blossom">Explore All Books &rarr;</a>
+        </div>
+        <div class="stack-3d">
+          <div class="book-slab" style="background:#f8bbd0; color:#4a1525; width:190px;">Shatter Me</div>
+          <div class="book-slab" style="background:#d1c4e9; color:#241445; width:215px;">Twisted Games</div>
+          <div class="book-slab" style="background:#ffe0b2; color:#4e2600; width:230px;">Before the Coffee Gets Cold</div>
+          <div class="book-slab" style="background:#b2dfdb; color:#00332c; width:245px;">Clean Code</div>
+        </div>
       </div>
-      <div class="mood-card">
-        <span class="mood-pill">02 &bull; Escapism</span>
-        <h3>Modern Fiction</h3>
-        <p>Award-winning sci-fi adventures, literary fables, and page-turners.</p>
-        <a href="products.html">Explore Shelf &rarr;</a>
+
+      <!-- Scene 2: Walking Under Cherry Blossoms Reading -->
+      <div class="scene-slide scene-2">
+        <div class="scene-copy">
+          <span class="scene-tag">Scene II &bull; Sakura Boulevard Walk</span>
+          <h1>Walking Beneath Cherry Blossoms, Lost in a Chapter.</h1>
+          <p>Soft spring petals, slow-burn love stories, and heartfelt fiction curated for quiet afternoon strolls.</p>
+          <a href="products.html" class="btn-blossom">Browse Romance Shelf &rarr;</a>
+        </div>
+        <div class="vignette-art">
+          <svg width="96" height="96" viewBox="0 0 24 24" fill="none" stroke="#881337" stroke-width="1.5">
+            <path d="M12 7.5a4.5 4.5 0 1 1 4.5 4.5M12 7.5A4.5 4.5 0 1 0 7.5 12M12 7.5V9m-4.5 3a4.5 4.5 0 1 0 4.5 4.5M7.5 12H9m7.5 0a4.5 4.5 0 1 1-4.5 4.5m4.5-4.5H15m-3 4.5V15"/>
+            <circle cx="12" cy="12" r="2" fill="#f43f5e"/>
+          </svg>
+          <p class="serif" style="font-size:18px; font-weight:700; color:#4c0519; margin-top:10px;">"Every petal carries a page yet unread."</p>
+        </div>
       </div>
-      <div class="mood-card">
-        <span class="mood-pill">03 &bull; Deep Focus</span>
-        <h3>Mind &amp; Habits</h3>
-        <p>Evidence-based guides on productivity, attention, and daily systems.</p>
-        <a href="products.html">Explore Shelf &rarr;</a>
+
+      <!-- Scene 3: Scenic Train Window Reading -->
+      <div class="scene-slide scene-3">
+        <div class="scene-copy">
+          <span class="scene-tag">Scene III &bull; Window Seat Express</span>
+          <h1>Rain on the Train Window, Warm Pages in Hand.</h1>
+          <p>Turn every long commute into an escape with immersive novels that travel with you.</p>
+          <a href="#quote-sam" class="btn-blossom">Read Famous Quote ✨</a>
+        </div>
+        <div class="vignette-art">
+          <svg width="96" height="96" viewBox="0 0 24 24" fill="none" stroke="#ffd166" stroke-width="1.5">
+            <rect x="4" y="3" width="16" height="16" rx="3"/>
+            <line x1="4" y1="11" x2="20" y2="11"/>
+            <line x1="12" y1="3" x2="12" y2="11"/>
+            <circle cx="8" cy="15" r="1" fill="#ffd166"/><circle cx="16" cy="15" r="1" fill="#ffd166"/>
+          </svg>
+          <p class="serif" style="font-size:18px; font-weight:700; color:#fff8e7; margin-top:10px;">"Miles pass like paragraphs on a window seat."</p>
+        </div>
       </div>
-      <div class="mood-card">
-        <span class="mood-pill">04 &bull; Semester Prep</span>
-        <h3>Engineering &amp; GATE</h3>
-        <p>Core semester reference textbooks with solved problem sets.</p>
-        <a href="products.html">Explore Shelf &rarr;</a>
+
+      <div class="scene-dots">
+        <span>3D Library &bull; Sakura Walk &bull; Train Reading (Auto-Playing)</span>
       </div>
     </section>
 
-    <!-- Published-Style Bestsellers Shelf -->
-    <div class="section-header">
-      <div>
-        <h2>Editor's Bestsellers</h2>
-        <p>Original editions with authentic cover typography and previews</p>
-      </div>
+    <!-- Featured Books (Click Cover or Quote to Trigger Animated Quote) -->
+    <div class="section-head">
+      <h2>Blossom &amp; Heartfelt Picks (Click a Book for a Quote)</h2>
+      <a href="products.html" class="btn-outline">Open Full Catalog &rarr;</a>
     </div>
 
-    <section class="product-grid">
+    <section class="book-grid">
 
-      <!-- Book 1: Clean Code (Prentice Hall Authentic Cover Style) -->
+      <!-- Book 1: Shatter Me -->
       <article class="book-card">
-        <input type="checkbox" id="w-home-1" class="wish-checkbox">
-        <label for="w-home-1" class="wish-btn" title="Save to Wishlist"></label>
-
+        <input type="checkbox" id="h-w1" class="wish-input" checked>
+        <label for="h-w1" class="wish-heart" title="Save to Wishlist"></label>
         <div>
-          <div class="cover-stage">
-            <div class="published-cover" style="background:#f8f9fa; border-top: 14px solid #1b4965; padding:12px;">
-              <div style="font-size:8px; letter-spacing:1.2px; color:#555; font-weight:700;">ROBERT C. MARTIN SERIES</div>
-              <div style="text-align:left; margin:6px 0;">
-                <div style="font-size:21px; font-weight:800; color:#1b4965; line-height:1.05; font-family:'DM Sans',sans-serif;">Clean<br>Code</div>
-                <div style="font-size:8px; color:#444; margin-top:4px; line-height:1.2;">A Handbook of Agile Software Craftsmanship</div>
+          <a href="#quote-shatter" class="cover-frame" title="Click for famous quote">
+            <div class="book-cover" style="background: radial-gradient(circle at 50% 42%, #80ed99 0%, #22577a 55%, #111827 100%); color:#ffffff; padding:14px 10px; text-align:center;">
+              <div style="font-size:7.5px; letter-spacing:1.4px; color:#c7f9cc; font-weight:700;">NEW YORK TIMES BESTSELLER</div>
+              <div>
+                <div style="font-family:'Cormorant Garamond',serif; font-size:24px; font-weight:700; letter-spacing:1px; line-height:1.05;">SHATTER<br>ME</div>
+                <div style="font-size:20px; margin-top:4px;">👁️</div>
               </div>
-              <div style="background:#1b4965; color:#fff; font-size:8px; padding:4px 6px; border-radius:2px; display:flex; justify-content:space-between;">
-                <span>R. C. Martin</span>
-                <span>Prentice Hall</span>
-              </div>
+              <div style="font-size:8.5px; letter-spacing:1.5px; font-weight:700;">TAHEREH MAFI</div>
             </div>
-          </div>
-
-          <div class="book-meta">
-            <span>Computer Science</span>
-            <span class="format-badge">Paperback</span>
-          </div>
-          <h3 class="book-title">Clean Code</h3>
-          <p class="book-author">Robert C. Martin</p>
-          <div class="rating">★★★★★ <span>(4,120)</span></div>
+          </a>
+          <span class="genre-pill">Dystopian Romance</span>
+          <h3 class="book-title"><a href="#quote-shatter">Shatter Me</a></h3>
+          <p class="book-author">Tahereh Mafi</p>
+          <div class="book-price">₹349 <span>₹499</span></div>
         </div>
-
-        <div>
-          <div class="price-row">
-            <span class="price">₹549</span>
-            <span class="mrp">₹899</span>
-          </div>
-          <div class="card-actions">
-            <a href="cart.html" class="btn-primary">Add to Bag</a>
-            <a href="products.html#preview-cleancode" class="btn-outline">Look Inside</a>
-          </div>
+        <div class="card-btns">
+          <a href="cart.html" class="btn-blossom">🛒 Add</a>
+          <a href="#quote-shatter" class="btn-outline">✨ Quote</a>
         </div>
       </article>
 
-      <!-- Book 2: Atomic Habits (Avery Authentic Cream & Gold Cover Style) -->
+      <!-- Book 2: Twisted Games -->
       <article class="book-card">
-        <input type="checkbox" id="w-home-2" class="wish-checkbox" checked>
-        <label for="w-home-2" class="wish-btn" title="Save to Wishlist"></label>
-
+        <input type="checkbox" id="h-w2" class="wish-input">
+        <label for="h-w2" class="wish-heart" title="Save to Wishlist"></label>
         <div>
-          <div class="cover-stage">
-            <div class="published-cover" style="background:#fbf8f1; border: 1px solid #e5dec9; padding:14px 12px; text-align:center;">
-              <div style="font-size:7px; letter-spacing:1px; color:#b8860b; font-weight:700;">#1 NEW YORK TIMES BESTSELLER</div>
+          <a href="#quote-twisted" class="cover-frame" title="Click for famous quote">
+            <div class="book-cover" style="background: linear-gradient(155deg, #1e3a8a 0%, #3b82f6 50%, #0f172a 100%); color:#fef08a; padding:14px 10px; text-align:center;">
+              <div style="font-size:7.5px; letter-spacing:1.5px; color:#fde047;">ROYAL BODYGUARD ROMANCE</div>
               <div>
-                <div style="font-family:'Playfair Display',serif; font-size:21px; font-weight:700; color:#1c1b18; line-height:1.05;">Atomic<br>Habits</div>
-                <div style="width:28px; height:2px; background:#d49a35; margin:6px auto;"></div>
-                <div style="font-size:7.5px; color:#555;">Tiny Changes, Remarkable Results</div>
+                <div style="font-family:'Cormorant Garamond',serif; font-size:23px; font-weight:700; line-height:1.05;">TWISTED<br>GAMES</div>
+                <div style="font-size:18px; margin-top:4px;">👑</div>
               </div>
-              <div style="font-size:9px; font-weight:700; letter-spacing:1.5px; color:#1c1b18;">JAMES CLEAR <span style="display:block; font-size:7px; color:#888; font-weight:400;">AVERY</span></div>
+              <div style="font-size:8.5px; letter-spacing:1.5px; color:#ffffff; font-weight:700;">ANA HUANG</div>
             </div>
-          </div>
-
-          <div class="book-meta">
-            <span>Self-Growth</span>
-            <span class="format-badge">Hardcover</span>
-          </div>
-          <h3 class="book-title">Atomic Habits</h3>
-          <p class="book-author">James Clear</p>
-          <div class="rating">★★★★★ <span>(9,840)</span></div>
+          </a>
+          <span class="genre-pill">Contemporary Romance</span>
+          <h3 class="book-title"><a href="#quote-twisted">Twisted Games</a></h3>
+          <p class="book-author">Ana Huang</p>
+          <div class="book-price">₹399 <span>₹599</span></div>
         </div>
+        <div class="card-btns">
+          <a href="cart.html" class="btn-blossom">🛒 Add</a>
+✨ Quote
 
-        <div>
-          <div class="price-row">
-            <span class="price">₹399</span>
-            <span class="mrp">₹599</span>
-          </div>
-          <div class="card-actions">
-            <a href="cart.html" class="btn-primary">Add to Bag</a>
-            <a href="products.html#preview-atomic" class="btn-outline">Look Inside</a>
-          </div>
-        </div>
-      </article>
+HEARTFELT FICTION
 
-      <!-- Book 3: Project Hail Mary (Ballantine Space Cover Style) -->
-      <article class="book-card">
-        <input type="checkbox" id="w-home-3" class="wish-checkbox">
-        <label for="w-home-3" class="wish-btn" title="Save to Wishlist"></label>
+You've
+Reached
+Sam
+🌸📞
 
-        <div>
-          <div class="cover-stage">
-            <div class="published-cover" style="background: radial-gradient(circle at 75% 25%, #f4a261 0%, #e76f51 22%, #1d1e2c 65%); color:#fff; padding:14px 12px; text-align:center;">
-              <div style="font-size:8px; letter-spacing:1.5px; color:#ffd166; font-weight:700;">ANDY WEIR</div>
-              <div>
-                <div style="font-size:10px; letter-spacing:2px; opacity:0.85;">PROJECT</div>
-                <div style="font-size:20px; font-weight:800; letter-spacing:1px; line-height:1.1;">HAIL<br>MARY</div>
-              </div>
-              <div style="font-size:7px; color:#cbd5e1; letter-spacing:0.8px;">AUTHOR OF THE MARTIAN &bull; BALLANTINE</div>
-            </div>
-          </div>
+DUSTIN THAO
 
-          <div class="book-meta">
-            <span>Sci-Fi Fiction</span>
-            <span class="format-badge">Paperback</span>
-          </div>
-          <h3 class="book-title">Project Hail Mary</h3>
-          <p class="book-author">Andy Weir</p>
-          <div class="rating">★★★★★ <span>(6,310)</span></div>
-        </div>
 
-        <div>
-          <div class="price-row">
-            <span class="price">₹449</span>
-            <span class="mrp">₹699</span>
-          </div>
-          <div class="card-actions">
-            <a href="cart.html" class="btn-primary">Add to Bag</a>
+Emotional Love Story
+You've Reached Sam
+Dustin Thao
+₹329 ₹499
+
+
+🛒 Add
+✨ Quote
+
+TOKYO TIME-TRAVEL TALE
+
+Before the
+Coffee Gets
+Cold
+☕🌸
+
+TOSHIKAZU KAWAGUCHI
+
+
+Japanese Fiction
+Before the Coffee Gets Cold
+Toshikazu Kawaguchi
+₹379 ₹550
+
+
+🛒 Add
+✨ Quote
+
+×
+Shatter Me Series • Famous Passage
+
+"I spent my life folded between the pages of books. In the absence of human relationships I formed bonds with paper characters."
+— Tahereh Mafi, Shatter Me
+
+
+Add Edition to Bag — ₹349
+More Romance
+
+
+×
+Twisted Games • Famous Passage
+
+"If loving you is a mistake, then let me be wrong for the rest of my life. You are my princess, my duty, and my heart."
+— Rhys Larsen, Twisted Games
+
+
+Add Edition to Bag — ₹399
+More Romance
+
+
+×
+You've Reached Sam • Famous Passage
+
+"If I could go back to that rainy afternoon under the cherry blossoms, I would hold onto every second a little longer."
+— Dustin Thao, You've Reached Sam
+
+
+Add Edition to Bag — ₹329
+More Fiction
+
+
+×
+Before the Coffee Gets Cold • Famous Passage
+
+"Even if the past cannot be changed, the heart of the person sitting across from you can still bloom in the present."
+— Toshikazu Kawaguchi
+
+
+Add Edition to Bag — ₹379
+More Fiction
+
+
+© 2026 BookVerse Blossom & Storybook Edition • Built with HTML5 & CSS3
