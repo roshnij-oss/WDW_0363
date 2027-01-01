@@ -3,19 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>BookVerse — Cherry Blossom &amp; Storybook Edition</title>
+  <title>BookVerse — Literary Dreamscapes &amp; Bookstore</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- Floating Cherry Blossom Petals -->
-  <div class="sakura-layer" aria-hidden="true">
-    <div class="petal"></div><div class="petal"></div><div class="petal"></div>
-    <div class="petal"></div><div class="petal"></div><div class="petal"></div>
-    <div class="petal"></div>
-  </div>
-
-  <!-- Header -->
   <header class="navbar">
     <a href="index.html" class="brand-logo">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -28,20 +20,20 @@
     <nav class="nav-menu">
       <div class="dropdown">
         <a href="products.html" class="nav-link">
-          Genres
+          Explore Worlds
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
         </a>
         <div class="dropdown-menu">
-          <a href="products.html">🌸 All Curated Books</a>
-          <a href="products.html">💕 Romance &amp; Love Stories</a>
-          <a href="products.html">✨ Fantasy &amp; Dystopian</a>
-          <a href="products.html">💻 Computer Science</a>
-          <a href="products.html">🌱 Self-Growth &amp; Healing</a>
+          <a href="products.html">🌸 Cherry Blossom Romance</a>
+          <a href="products.html">🌙 Mountain Cliff Stargazing</a>
+          <a href="products.html">☄️ Lakeside Comet &amp; Wonder</a>
+          <a href="products.html">🌌 Deep Nebula Sci-Fi</a>
+          <a href="products.html">🌿 Botanical Self-Growth</a>
+          <a href="products.html">🏛️ Classic Library &amp; CS</a>
         </div>
       </div>
-
-      <a href="products.html" class="nav-link">Catalog</a>
-      <a href="#quote-shatter" class="nav-link">Famous Quotes ✨</a>
+      <a href="products.html" class="nav-link">All Books</a>
+      <a href="#quote-gatsby" class="nav-link">Famous Quotes ✨</a>
     </nav>
 
     <div class="header-right">
@@ -49,14 +41,13 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
           <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
         </svg>
-        <input type="text" list="sakura-books" placeholder="Search books, romance, quotes...">
-        <datalist id="sakura-books">
-          <option value="Shatter Me — Tahereh Mafi">
-          <option value="Twisted Games — Ana Huang">
-          <option value="You've Reached Sam — Dustin Thao">
-          <option value="Before the Coffee Gets Cold — Toshikazu Kawaguchi">
-          <option value="Clean Code — Robert C. Martin">
-          <option value="Atomic Habits — James Clear">
+        <input type="text" list="home-books" placeholder="Search books or themes...">
+        <datalist id="home-books">
+          <option value="The Unexpected Hitch — Cherry Blossom Romance">
+          <option value="The Night Circus — Mountain Cliff">
+          <option value="A Thousand Splendid Suns — Lakeside">
+          <option value="Project Hail Mary — Galaxy Sci-Fi">
+          <option value="Clean Code — Library CS">
         </datalist>
       </form>
 
@@ -78,204 +69,190 @@
 
   <main class="container">
 
-    <!-- 3D Auto-Changing Storybook Hero Stage -->
-    <section class="hero-3d-stage" aria-label="Featured Reading Scenes">
+    <!-- 3D Auto-Cycling 5-Scene Stage -->
+    <section class="hero-stage" aria-label="Interactive Reading Scenes">
 
-      <!-- Scene 1: 3D Library Stack of Books -->
+      <!-- Scene 1: 3D Library Stack -->
       <div class="scene-slide scene-1">
-        <div class="scene-copy">
-          <span class="scene-tag">Scene I &bull; The Midnight Library</span>
-          <h1>Step Inside a 3D Stack of Unforgettable Stories.</h1>
-          <p>Click any book cover below to reveal animated passages from beloved romance, fantasy, and engineering classics.</p>
-          <a href="products.html" class="btn-blossom">Explore All Books &rarr;</a>
-        </div>
+        <span class="scene-badge">Scene 01 &bull; 3D Grand Library</span>
         <div class="stack-3d">
-          <div class="book-slab" style="background:#f8bbd0; color:#4a1525; width:190px;">Shatter Me</div>
-          <div class="book-slab" style="background:#d1c4e9; color:#241445; width:215px;">Twisted Games</div>
-          <div class="book-slab" style="background:#ffe0b2; color:#4e2600; width:230px;">Before the Coffee Gets Cold</div>
-          <div class="book-slab" style="background:#b2dfdb; color:#00332c; width:245px;">Clean Code</div>
+          <div class="book-slab" style="width:170px; background:#b85d6f;">THE NIGHT CIRCUS</div>
+          <div class="book-slab" style="width:205px; background:#2b5876;">PROJECT HAIL MARY</div>
+          <div class="book-slab" style="width:230px; background:#3d8b40;">ATOMIC HABITS</div>
+          <div class="book-slab" style="width:255px; background:#8c4a27;">CLEAN CODE</div>
         </div>
+        <h1>Step Inside a Living 3D Library</h1>
+        <p>Every shelf opens a different atmosphere—click any book to reveal animated quotes from classic literature.</p>
+        <a href="products.html" class="btn-primary">Enter the Bookstore &rarr;</a>
       </div>
 
-      <!-- Scene 2: Walking Under Cherry Blossoms Reading -->
+      <!-- Scene 2: Walking Under Cherry Blossoms -->
       <div class="scene-slide scene-2">
-        <div class="scene-copy">
-          <span class="scene-tag">Scene II &bull; Sakura Boulevard Walk</span>
-          <h1>Walking Beneath Cherry Blossoms, Lost in a Chapter.</h1>
-          <p>Soft spring petals, slow-burn love stories, and heartfelt fiction curated for quiet afternoon strolls.</p>
-          <a href="products.html" class="btn-blossom">Browse Romance Shelf &rarr;</a>
-        </div>
-        <div class="vignette-art">
-          <svg width="96" height="96" viewBox="0 0 24 24" fill="none" stroke="#881337" stroke-width="1.5">
-            <path d="M12 7.5a4.5 4.5 0 1 1 4.5 4.5M12 7.5A4.5 4.5 0 1 0 7.5 12M12 7.5V9m-4.5 3a4.5 4.5 0 1 0 4.5 4.5M7.5 12H9m7.5 0a4.5 4.5 0 1 1-4.5 4.5m4.5-4.5H15m-3 4.5V15"/>
-            <circle cx="12" cy="12" r="2" fill="#f43f5e"/>
-          </svg>
-          <p class="serif" style="font-size:18px; font-weight:700; color:#4c0519; margin-top:10px;">"Every petal carries a page yet unread."</p>
-        </div>
+        <div class="petal" style="left:12%; animation-delay:0s;"></div>
+        <div class="petal" style="left:32%; animation-delay:1.5s;"></div>
+        <div class="petal" style="left:58%; animation-delay:0.8s;"></div>
+        <div class="petal" style="left:78%; animation-delay:2.2s;"></div>
+        <span class="scene-badge" style="background:rgba(184,93,111,0.15); color:#8e3f50;">Scene 02 &bull; Cherry Blossom Path</span>
+        <h1>Walking Under Falling Petals, Lost in a Love Story</h1>
+        <p>Explore tender romance and poetic fiction wrapped in soft sakura pink.</p>
+        <a href="products.html" class="btn-primary">Browse Romance Shelf &rarr;</a>
       </div>
 
-      <!-- Scene 3: Scenic Train Window Reading -->
+      <!-- Scene 3: Scenic Train Journey Reading -->
       <div class="scene-slide scene-3">
-        <div class="scene-copy">
-          <span class="scene-tag">Scene III &bull; Window Seat Express</span>
-          <h1>Rain on the Train Window, Warm Pages in Hand.</h1>
-          <p>Turn every long commute into an escape with immersive novels that travel with you.</p>
-          <a href="#quote-sam" class="btn-blossom">Read Famous Quote ✨</a>
-        </div>
-        <div class="vignette-art">
-          <svg width="96" height="96" viewBox="0 0 24 24" fill="none" stroke="#ffd166" stroke-width="1.5">
-            <rect x="4" y="3" width="16" height="16" rx="3"/>
-            <line x1="4" y1="11" x2="20" y2="11"/>
-            <line x1="12" y1="3" x2="12" y2="11"/>
-            <circle cx="8" cy="15" r="1" fill="#ffd166"/><circle cx="16" cy="15" r="1" fill="#ffd166"/>
-          </svg>
-          <p class="serif" style="font-size:18px; font-weight:700; color:#fff8e7; margin-top:10px;">"Miles pass like paragraphs on a window seat."</p>
-        </div>
+        <span class="scene-badge">Scene 03 &bull; Window Seat Express</span>
+        <h1>Reading on a Golden-Hour Train Journey</h1>
+        <p>Turn pages as misty hills and sunsets glide past your window seat.</p>
+        <a href="products.html" class="btn-primary">Discover Travel &amp; Fiction &rarr;</a>
       </div>
 
-      <div class="scene-dots">
-        <span>3D Library &bull; Sakura Walk &bull; Train Reading (Auto-Playing)</span>
+      <!-- Scene 4: Sitting on Mountain Cliff Watching Moon & Stars -->
+      <div class="scene-slide scene-4">
+        <div class="moon-orb"></div>
+        <div class="cliff-silhouette"></div>
+        <span class="scene-badge">Scene 04 &bull; Midnight Mountain Cliff</span>
+        <h1>Sitting on a Mountain Cliff Under the Silver Moon</h1>
+        <p>Quiet philosophical tales and starlit adventures for late-night thinkers.</p>
+        <a href="products.html" class="btn-primary">Explore Stargazer Reads &rarr;</a>
       </div>
+
+      <!-- Scene 5: Sitting on Grass Beside Lake with Falling Comet -->
+      <div class="scene-slide scene-5">
+        <div class="comet-streak"></div>
+        <div class="lake-water"></div>
+        <span class="scene-badge">Scene 05 &bull; Lakeside Comet &amp; Shooting Stars</span>
+        <h1>By the Still Lake as a Comet Streaks Across the Sky</h1>
+        <p>Cosmic sci-fi and luminous stories that feel like wishing on a falling star.</p>
+        <a href="products.html" class="btn-primary">Explore Galaxy &amp; Lake Reads &rarr;</a>
+      </div>
+
     </section>
 
-    <!-- Featured Books (Click Cover or Quote to Trigger Animated Quote) -->
-    <div class="section-head">
-      <h2>Blossom &amp; Heartfelt Picks (Click a Book for a Quote)</h2>
-      <a href="products.html" class="btn-outline">Open Full Catalog &rarr;</a>
+    <!-- Featured Books with Animated Quotes on Click -->
+    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:20px;">
+      <div>
+        <h2 style="font-size:28px;">Click Any Book for an Animated Quote ✨</h2>
+        <p style="font-size:14px; color:var(--muted);">Handpicked editions across romance, galaxy sci-fi, and library classics</p>
+      </div>
+      <a href="products.html" class="btn-primary">Open Interactive Theme Catalog &rarr;</a>
     </div>
 
     <section class="book-grid">
 
-      <!-- Book 1: Shatter Me -->
+      <!-- Book 1 -->
       <article class="book-card">
-        <input type="checkbox" id="h-w1" class="wish-input" checked>
-        <label for="h-w1" class="wish-heart" title="Save to Wishlist"></label>
+        <input type="checkbox" id="hw1" class="wish-input" checked>
+        <label for="hw1" class="wish-heart" title="Wishlist"></label>
         <div>
-          <a href="#quote-shatter" class="cover-frame" title="Click for famous quote">
-            <div class="book-cover" style="background: radial-gradient(circle at 50% 42%, #80ed99 0%, #22577a 55%, #111827 100%); color:#ffffff; padding:14px 10px; text-align:center;">
-              <div style="font-size:7.5px; letter-spacing:1.4px; color:#c7f9cc; font-weight:700;">NEW YORK TIMES BESTSELLER</div>
-              <div>
-                <div style="font-family:'Cormorant Garamond',serif; font-size:24px; font-weight:700; letter-spacing:1px; line-height:1.05;">SHATTER<br>ME</div>
-                <div style="font-size:20px; margin-top:4px;">👁️</div>
-              </div>
-              <div style="font-size:8.5px; letter-spacing:1.5px; font-weight:700;">TAHEREH MAFI</div>
-            </div>
-          </a>
-          <span class="genre-pill">Dystopian Romance</span>
-          <h3 class="book-title"><a href="#quote-shatter">Shatter Me</a></h3>
-          <p class="book-author">Tahereh Mafi</p>
-          <div class="book-price">₹349 <span>₹499</span></div>
+          <div class="cover-frame">
+            <a href="#quote-hitch" class="book-cover" style="background: linear-gradient(160deg, #ffe5ec 0%, #ffb3c6 100%); color:#4a1525; padding:14px 10px; text-align:center;">
+              <div style="font-size:8px; font-weight:700; color:#b85d6f;">CHERRY BLOSSOM EDITION</div>
+              <div style="font-size:17px; font-weight:800; line-height:1.1;">THE<br>UNEXPECTED<br>HITCH</div>
+              <div style="font-size:8.5px; font-weight:700;">Sarah Jane Peterson</div>
+            </a>
+          </div>
+          <h3 class="book-title"><a href="#quote-hitch">The Unexpected Hitch</a></h3>
+          <p class="book-author">Sarah Jane Peterson &bull; Romance</p>
+          <div class="book-price">₹380 <span>₹550</span></div>
         </div>
         <div class="card-btns">
-          <a href="cart.html" class="btn-blossom">🛒 Add</a>
-          <a href="#quote-shatter" class="btn-outline">✨ Quote</a>
+          <a href="cart.html" class="btn-primary">🛒 Add</a>
+          <a href="#quote-hitch" class="btn-outline">✨ Quote</a>
         </div>
       </article>
 
-      <!-- Book 2: Twisted Games -->
+      <!-- Book 2 -->
       <article class="book-card">
-        <input type="checkbox" id="h-w2" class="wish-input">
-        <label for="h-w2" class="wish-heart" title="Save to Wishlist"></label>
+        <input type="checkbox" id="hw2" class="wish-input">
+        <label for="hw2" class="wish-heart" title="Wishlist"></label>
         <div>
-          <a href="#quote-twisted" class="cover-frame" title="Click for famous quote">
-            <div class="book-cover" style="background: linear-gradient(155deg, #1e3a8a 0%, #3b82f6 50%, #0f172a 100%); color:#fef08a; padding:14px 10px; text-align:center;">
-              <div style="font-size:7.5px; letter-spacing:1.5px; color:#fde047;">ROYAL BODYGUARD ROMANCE</div>
-              <div>
-                <div style="font-family:'Cormorant Garamond',serif; font-size:23px; font-weight:700; line-height:1.05;">TWISTED<br>GAMES</div>
-                <div style="font-size:18px; margin-top:4px;">👑</div>
-              </div>
-              <div style="font-size:8.5px; letter-spacing:1.5px; color:#ffffff; font-weight:700;">ANA HUANG</div>
-            </div>
-          </a>
-          <span class="genre-pill">Contemporary Romance</span>
-          <h3 class="book-title"><a href="#quote-twisted">Twisted Games</a></h3>
-          <p class="book-author">Ana Huang</p>
-          <div class="book-price">₹399 <span>₹599</span></div>
+          <div class="cover-frame">
+            <a href="#quote-circus" class="book-cover" style="background: radial-gradient(circle at 70% 25%, #f4d35e 0%, #1b263b 65%); color:#fff; padding:14px 10px; text-align:center;">
+              <div style="font-size:8px; color:#f4d35e; letter-spacing:1px;">MIDNIGHT CLIFF PICK</div>
+              <div style="font-family:'Playfair Display',serif; font-size:18px; font-weight:700;">THE NIGHT<br>CIRCUS</div>
+              <div style="font-size:8px; color:#cbd5e1;">ERIN MORGENSTERN</div>
+            </a>
+          </div>
+          <h3 class="book-title"><a href="#quote-circus">The Night Circus</a></h3>
+          <p class="book-author">Erin Morgenstern &bull; Starlit Fantasy</p>
+          <div class="book-price">₹460 <span>₹699</span></div>
         </div>
         <div class="card-btns">
-          <a href="cart.html" class="btn-blossom">🛒 Add</a>
-✨ Quote
+          <a href="cart.html" class="btn-primary">🛒 Add</a>
+          <a href="#quote-circus" class="btn-outline">✨ Quote</a>
+        </div>
+      </article>
 
-HEARTFELT FICTION
-
-You've
-Reached
-Sam
-🌸📞
-
-DUSTIN THAO
-
-
-Emotional Love Story
-You've Reached Sam
-Dustin Thao
-₹329 ₹499
+      <!-- Book 3 -->
+      <article class="book-card">
+        <input type="checkbox" id="hw3" class="wish-input">
+        <label for="hw3" class="wish-heart" title="Wishlist"></label>
+        <div>
+          <div class="cover-frame">
+            <a href="#quote-hailmary" class="book-cover" style="background: radial-gradient(circle at 30% 25%, #c084fc 0%, #1e1b4b 70%); color:#fff; padding:14px 10px; text-align:center;">
+              <div style="font-size:8px; color:#e9d5ff; letter-spacing:1px;">GALAXY SCI-FI</div>
+              <div style="font-size:19px; font-weight:800; line-height:1.1;">PROJECT<br>HAIL MARY</div>
+              <div style="font-size:8px; color:#cbd5e1;">ANDY WEIR</div>
+Project Hail Mary
+Andy Weir • Deep Space
+₹449 ₹699
 
 
 🛒 Add
 ✨ Quote
 
-TOKYO TIME-TRAVEL TALE
-
-Before the
-Coffee Gets
-Cold
-☕🌸
-
-TOSHIKAZU KAWAGUCHI
+PRENTICE HALL
+Clean
+Code
+Robert C. Martin
 
 
-Japanese Fiction
-Before the Coffee Gets Cold
-Toshikazu Kawaguchi
-₹379 ₹550
+Clean Code
+Robert C. Martin • Engineering
+₹549 ₹899
 
 
 🛒 Add
 ✨ Quote
 
 ×
-Shatter Me Series • Famous Passage
+🌸 Cherry Blossom Romance
+The Unexpected Hitch
 
-"I spent my life folded between the pages of books. In the absence of human relationships I formed bonds with paper characters."
-— Tahereh Mafi, Shatter Me
-
-
-Add Edition to Bag — ₹349
-More Romance
-
+"Some love stories don't arrive with fireworks—they drift in quietly, like cherry blossoms landing on an open page."
+— Sarah Jane Peterson
+Add Book to Bag — ₹380
 
 ×
-Twisted Games • Famous Passage
+🌙 Starlit Fantasy
+The Night Circus
 
-"If loving you is a mistake, then let me be wrong for the rest of my life. You are my princess, my duty, and my heart."
-— Rhys Larsen, Twisted Games
-
-
-Add Edition to Bag — ₹399
-More Romance
-
+"The finest of pleasures are always the unexpected ones—stories told beneath a canopy of silver stars."
+— Erin Morgenstern
+Add Book to Bag — ₹460
 
 ×
-You've Reached Sam • Famous Passage
+🌌 Galaxy Sci-Fi
+Project Hail Mary
 
-"If I could go back to that rainy afternoon under the cherry blossoms, I would hold onto every second a little longer."
-— Dustin Thao, You've Reached Sam
-
-
-Add Edition to Bag — ₹329
-More Fiction
-
+"Human beings have a remarkable ability to turn curiosity into light across the darkest reaches of the galaxy."
+— Andy Weir
+Add Book to Bag — ₹449
 
 ×
-Before the Coffee Gets Cold • Famous Passage
+🏛️ Software Craft
+Clean Code
 
-"Even if the past cannot be changed, the heart of the person sitting across from you can still bloom in the present."
-— Toshikazu Kawaguchi
+"Clean code always looks like it was written by someone who cares."
+— Robert C. Martin
+Add Book to Bag — ₹549
 
+×
+✨ Classic Literature
+The Great Gatsby
 
-Add Edition to Bag — ₹379
-More Fiction
+"So we beat on, boats against the current, borne back ceaselessly into the past."
+— F. Scott Fitzgerald
+Explore All Classics
 
-
-© 2026 BookVerse Blossom & Storybook Edition • Built with HTML5 & CSS3
+© 2026 BookVerse Literary Dreamscapes • Built with Pure HTML5 & CSS3
