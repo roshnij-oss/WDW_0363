@@ -3,62 +3,68 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>BookVerse — Literary Dreamscapes &amp; Bookstore</title>
+  <title>BookVerse — Where Stories Become Worlds</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body id="top">
 
+  <!-- Sticky Glass Header -->
   <header class="navbar">
     <a href="index.html" class="brand-logo">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
         <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
         <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
       </svg>
       BookVerse
     </a>
 
-    <nav class="nav-menu">
+    <nav class="nav-menu" aria-label="Main Navigation">
       <div class="dropdown">
         <a href="products.html" class="nav-link">
           Explore Worlds
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
         </a>
         <div class="dropdown-menu">
-          <a href="products.html">🌸 Cherry Blossom Romance</a>
-          <a href="products.html">🌙 Mountain Cliff Stargazing</a>
-          <a href="products.html">☄️ Lakeside Comet &amp; Wonder</a>
-          <a href="products.html">🌌 Deep Nebula Sci-Fi</a>
-          <a href="products.html">🌿 Botanical Self-Growth</a>
-          <a href="products.html">🏛️ Classic Library &amp; CS</a>
+          <a href="products.html">🌸 Romance &amp; Cherry Blossoms</a>
+          <a href="products.html">🕯️ Dark Academia</a>
+          <a href="products.html">🌙 Fantasy &amp; Moonlit Cliff</a>
+          <a href="products.html">🕵️ Mystery &amp; Detective</a>
+          <a href="products.html">🍃 Literary Fiction</a>
+          <a href="products.html">☄️ Sci-Fi &amp; Lakeside Comet</a>
+          <a href="products.html">🌿 Non-Fiction &amp; Craft</a>
         </div>
       </div>
-      <a href="products.html" class="nav-link">All Books</a>
-      <a href="#quote-gatsby" class="nav-link">Famous Quotes ✨</a>
+      <a href="products.html" class="nav-link">Catalogue</a>
+      <a href="book-details.html" class="nav-link">Featured Edition</a>
+      <a href="#quote-showcase" class="nav-link">Quotes ✨</a>
     </nav>
 
     <div class="header-right">
-      <form action="products.html" method="get" class="search-pill">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
-        </svg>
-        <input type="text" list="home-books" placeholder="Search books or themes...">
-        <datalist id="home-books">
-          <option value="The Unexpected Hitch — Cherry Blossom Romance">
-          <option value="The Night Circus — Mountain Cliff">
-          <option value="A Thousand Splendid Suns — Lakeside">
-          <option value="Project Hail Mary — Galaxy Sci-Fi">
-          <option value="Clean Code — Library CS">
+      <form action="products.html" method="get" class="search-form" role="search">
+        <input type="text" list="home-suggestions" placeholder="Search books, authors, genres..." aria-label="Search books">
+        <datalist id="home-suggestions">
+          <option value="Pride and Prejudice — Jane Austen">
+          <option value="The Little Paris Bookshop — Nina George">
+          <option value="The Secret History — Donna Tartt">
+          <option value="The Night Circus — Erin Morgenstern">
+          <option value="Murder on the Orient Express — Agatha Christie">
+          <option value="Norwegian Wood — Haruki Murakami">
+          <option value="Project Hail Mary — Andy Weir">
+          <option value="Dune — Frank Herbert">
+          <option value="Atomic Habits — James Clear">
+          <option value="Clean Code — Robert C. Martin">
         </datalist>
+        <button type="submit">Search</button>
       </form>
 
-      <a href="login.html" class="icon-btn" title="Account" aria-label="Account">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <a href="login.html" class="icon-btn" title="Member Account" aria-label="Member Account">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
           <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>
         </svg>
       </a>
 
-      <a href="cart.html" class="icon-btn" title="Reading Bag" aria-label="Cart">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <a href="cart.html" class="icon-btn" title="Reading Bag" aria-label="Reading Bag">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
           <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
           <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
         </svg>
@@ -69,190 +75,362 @@
 
   <main class="container">
 
-    <!-- 3D Auto-Cycling 5-Scene Stage -->
-    <section class="hero-stage" aria-label="Interactive Reading Scenes">
+    <!-- 6-Scene Immersive Atmospheric Hero -->
+    <section class="hero-stage" aria-label="Atmospheric Reading Scenes">
 
-      <!-- Scene 1: 3D Library Stack -->
-      <div class="scene-slide scene-1">
-        <span class="scene-badge">Scene 01 &bull; 3D Grand Library</span>
-        <div class="stack-3d">
-          <div class="book-slab" style="width:170px; background:#b85d6f;">THE NIGHT CIRCUS</div>
-          <div class="book-slab" style="width:205px; background:#2b5876;">PROJECT HAIL MARY</div>
-          <div class="book-slab" style="width:230px; background:#3d8b40;">ATOMIC HABITS</div>
-          <div class="book-slab" style="width:255px; background:#8c4a27;">CLEAN CODE</div>
+      <!-- Scene 1: Grand Vintage Library -->
+      <div class="scene-slide scene-library">
+        <span class="scene-tag">01 &bull; Grand Vintage Library</span>
+        <div class="stack-3d" aria-hidden="true">
+          <div class="book-slab" style="width:170px; background:#9e475c;">PRIDE AND PREJUDICE</div>
+          <div class="book-slab" style="width:205px; background:#2b3a67;">THE NIGHT CIRCUS</div>
+          <div class="book-slab" style="width:230px; background:#4a6b53;">NORWEGIAN WOOD</div>
+          <div class="book-slab" style="width:255px; background:#6b2737;">THE SECRET HISTORY</div>
         </div>
-        <h1>Step Inside a Living 3D Library</h1>
-        <p>Every shelf opens a different atmosphere—click any book to reveal animated quotes from classic literature.</p>
-        <a href="products.html" class="btn-primary">Enter the Bookstore &rarr;</a>
+        <h1>Step Into a Sanctuary of Timeless Stories</h1>
+        <p>Warm sunlight across tall oak bookshelves, curated editions, and atmospheric worlds waiting to be opened.</p>
+        <a href="products.html" class="btn-primary">Explore Books &rarr;</a>
       </div>
 
-      <!-- Scene 2: Walking Under Cherry Blossoms -->
-      <div class="scene-slide scene-2">
-        <div class="petal" style="left:12%; animation-delay:0s;"></div>
-        <div class="petal" style="left:32%; animation-delay:1.5s;"></div>
-        <div class="petal" style="left:58%; animation-delay:0.8s;"></div>
-        <div class="petal" style="left:78%; animation-delay:2.2s;"></div>
-        <span class="scene-badge" style="background:rgba(184,93,111,0.15); color:#8e3f50;">Scene 02 &bull; Cherry Blossom Path</span>
-        <h1>Walking Under Falling Petals, Lost in a Love Story</h1>
-        <p>Explore tender romance and poetic fiction wrapped in soft sakura pink.</p>
-        <a href="products.html" class="btn-primary">Browse Romance Shelf &rarr;</a>
+      <!-- Scene 2: Reading Inside a Moving Train -->
+      <div class="scene-slide scene-train">
+        <span class="scene-tag">02 &bull; Scenic Window-Seat Train</span>
+        <h1>Pages Turning as Misty Hills Glide Past Your Window</h1>
+        <p>Lose yourself in detective mysteries and sweeping journeys crafted for quiet travel hours.</p>
+        <a href="products.html" class="btn-primary">Browse Mystery &amp; Travel &rarr;</a>
       </div>
 
-      <!-- Scene 3: Scenic Train Journey Reading -->
-      <div class="scene-slide scene-3">
-        <span class="scene-badge">Scene 03 &bull; Window Seat Express</span>
-        <h1>Reading on a Golden-Hour Train Journey</h1>
-        <p>Turn pages as misty hills and sunsets glide past your window seat.</p>
-        <a href="products.html" class="btn-primary">Discover Travel &amp; Fiction &rarr;</a>
+      <!-- Scene 3: Cherry Blossom Road -->
+      <div class="scene-slide scene-sakura">
+        <div class="petal" style="left:14%; animation-delay:0s;" aria-hidden="true"></div>
+        <div class="petal" style="left:36%; animation-delay:1.4s;" aria-hidden="true"></div>
+        <div class="petal" style="left:62%; animation-delay:0.7s;" aria-hidden="true"></div>
+        <div class="petal" style="left:82%; animation-delay:2.1s;" aria-hidden="true"></div>
+        <span class="scene-tag" style="background:rgba(107,39,55,0.14); color:#6b2737;">03 &bull; Cherry Blossom Avenue</span>
+        <h1>Walking Beneath Falling Blossoms With an Open Novel</h1>
+        <p>Tender love stories and heartfelt fiction wrapped in soft blush and warm spring light.</p>
+        <a href="products.html" class="btn-primary">Discover Romance Shelf &rarr;</a>
       </div>
 
-      <!-- Scene 4: Sitting on Mountain Cliff Watching Moon & Stars -->
-      <div class="scene-slide scene-4">
-        <div class="moon-orb"></div>
-        <div class="cliff-silhouette"></div>
-        <span class="scene-badge">Scene 04 &bull; Midnight Mountain Cliff</span>
-        <h1>Sitting on a Mountain Cliff Under the Silver Moon</h1>
-        <p>Quiet philosophical tales and starlit adventures for late-night thinkers.</p>
-        <a href="products.html" class="btn-primary">Explore Stargazer Reads &rarr;</a>
+      <!-- Scene 4: Moonlit Mountain Cliff -->
+      <div class="scene-slide scene-cliff">
+        <div class="moon-orb" aria-hidden="true"></div>
+        <div class="cliff-shape" aria-hidden="true"></div>
+        <span class="scene-tag">04 &bull; Moonlit Mountain Cliff</span>
+        <h1>Quiet Midnight Reflections Beneath a Silver Moon</h1>
+        <p>Enchanted fantasy and dark academia tales for readers who love starlit solitude.</p>
+        <a href="products.html" class="btn-primary">Explore Fantasy &amp; Academia &rarr;</a>
       </div>
 
-      <!-- Scene 5: Sitting on Grass Beside Lake with Falling Comet -->
-      <div class="scene-slide scene-5">
-        <div class="comet-streak"></div>
-        <div class="lake-water"></div>
-        <span class="scene-badge">Scene 05 &bull; Lakeside Comet &amp; Shooting Stars</span>
-        <h1>By the Still Lake as a Comet Streaks Across the Sky</h1>
-        <p>Cosmic sci-fi and luminous stories that feel like wishing on a falling star.</p>
-        <a href="products.html" class="btn-primary">Explore Galaxy &amp; Lake Reads &rarr;</a>
+      <!-- Scene 5: Lakeside Meteor Shower -->
+      <div class="scene-slide scene-lake">
+        <div class="comet-streak" aria-hidden="true"></div>
+        <div class="lake-band" aria-hidden="true"></div>
+        <span class="scene-tag">05 &bull; Lakeside Meteor Shower</span>
+        <h1>Beside Still Waters While Comets Cross the Night Sky</h1>
+        <p>Expansive science fiction and cosmic wonders inspired by distant constellations.</p>
+        <a href="products.html" class="btn-primary">Explore Sci-Fi Worlds &rarr;</a>
+      </div>
+
+      <!-- Scene 6: Dreamy Flower-Filled Reading Garden -->
+      <div class="scene-slide scene-garden">
+        <span class="scene-tag" style="background:rgba(92,122,103,0.16); color:#27382c;">06 &bull; Floral Reading Garden</span>
+        <h1>Afternoon Light in a Quiet Botanical Courtyard</h1>
+        <p>Thoughtful literary fiction, mindful habits, and inspiring biographies to nurture your mind.</p>
+        <a href="products.html" class="btn-primary">Browse Literary &amp; Growth &rarr;</a>
       </div>
 
     </section>
 
-    <!-- Featured Books with Animated Quotes on Click -->
-    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:20px;">
+    <!-- Explore by Genre -->
+    <div class="section-header">
       <div>
-        <h2 style="font-size:28px;">Click Any Book for an Animated Quote ✨</h2>
-        <p style="font-size:14px; color:var(--muted);">Handpicked editions across romance, galaxy sci-fi, and library classics</p>
+        <h2>Explore by Literary Atmosphere</h2>
+        <p>Each genre transforms the reading room into its own visual world</p>
       </div>
-      <a href="products.html" class="btn-primary">Open Interactive Theme Catalog &rarr;</a>
+      <a href="products.html" class="btn-outline">Open Interactive Catalogue &rarr;</a>
+    </div>
+
+    <section class="collection-grid">
+      <a href="products.html" class="collection-card" style="background:linear-gradient(135deg,#fff5f7,#fce4ec);">
+        <span class="genre-tag">Blush &amp; Cherry Blossoms</span>
+        <h3 style="margin:6px 0;">Romance</h3>
+        <p style="font-size:13px; color:var(--muted);">Regency classics, Parisian bookshops, and heartfelt love stories.</p>
+      </a>
+      <a href="products.html" class="collection-card" style="background:linear-gradient(135deg,#f6efe6,#eadcd3);">
+        <span class="genre-tag">Burgundy &amp; Candlelight</span>
+        <h3 style="margin:6px 0;">Dark Academia</h3>
+        <p style="font-size:13px; color:var(--muted);">Secret societies, university halls, and poetic obsession.</p>
+      </a>
+      <a href="products.html" class="collection-card" style="background:linear-gradient(135deg,#eef2ff,#e0e7ff);">
+        <span class="genre-tag">Midnight Blue &amp; Starlight</span>
+        <h3 style="margin:6px 0;">Fantasy &amp; Mystery</h3>
+        <p style="font-size:13px; color:var(--muted);">Nocturnal circuses, epic magic, and locked-train detectives.</p>
+      </a>
+      <a href="products.html" class="collection-card" style="background:linear-gradient(135deg,#f3effb,#e6dff7);">
+        <span class="genre-tag">Deep Space &amp; Comets</span>
+        <h3 style="margin:6px 0;">Sci-Fi &amp; Literary</h3>
+        <p style="font-size:13px; color:var(--muted);">Interstellar survival, desert planets, and quiet human stories.</p>
+      </a>
+    </section>
+
+    <!-- Featured & Trending Reads -->
+    <div class="section-header">
+      <div>
+        <h2>Featured &amp; Trending Reads</h2>
+        <p>Click any book cover or Quote button to reveal an animated literary reflection</p>
+      </div>
+      <a href="products.html" class="btn-outline">View All 12 Editions &rarr;</a>
     </div>
 
     <section class="book-grid">
 
-      <!-- Book 1 -->
+      <!-- Book 1: Pride and Prejudice -->
       <article class="book-card">
         <input type="checkbox" id="hw1" class="wish-input" checked>
-        <label for="hw1" class="wish-heart" title="Wishlist"></label>
+        <label for="hw1" class="wish-heart" title="Save to Wishlist"></label>
         <div>
-          <div class="cover-frame">
-            <a href="#quote-hitch" class="book-cover" style="background: linear-gradient(160deg, #ffe5ec 0%, #ffb3c6 100%); color:#4a1525; padding:14px 10px; text-align:center;">
-              <div style="font-size:8px; font-weight:700; color:#b85d6f;">CHERRY BLOSSOM EDITION</div>
-              <div style="font-size:17px; font-weight:800; line-height:1.1;">THE<br>UNEXPECTED<br>HITCH</div>
-              <div style="font-size:8.5px; font-weight:700;">Sarah Jane Peterson</div>
+          <div class="cover-stage">
+                        <a href="#quote-pride" class="published-cover" style="background:linear-gradient(165deg,#f9e3e8,#e8b4bc); color:#4a1c28; border-top:12px solid #9e475c;">
+              <span style="font-size:8px; font-weight:700; letter-spacing:1px;">PENGUIN CLASSICS</span>
+              <span style="font-family:'Playfair Display',serif; font-size:18px; font-weight:700; line-height:1.15;">Pride and<br>Prejudice</span>
+              <span style="font-size:20px;">🌸</span>
+              <span style="font-size:8.5px; font-weight:700;">JANE AUSTEN</span>
             </a>
           </div>
-          <h3 class="book-title"><a href="#quote-hitch">The Unexpected Hitch</a></h3>
-          <p class="book-author">Sarah Jane Peterson &bull; Romance</p>
-          <div class="book-price">₹380 <span>₹550</span></div>
+          <span class="genre-tag">Romance &bull; Readers' Favourite</span>
+          <h3 class="book-title"><a href="#quote-pride">Pride and Prejudice</a></h3>
+          <p class="book-author">Jane Austen</p>
         </div>
-        <div class="card-btns">
-          <a href="cart.html" class="btn-primary">🛒 Add</a>
-          <a href="#quote-hitch" class="btn-outline">✨ Quote</a>
+        <div>
+          <div class="book-price">₹299 <span>₹450</span></div>
+          <div class="card-actions">
+            <a href="cart.html" class="btn-primary">Add to Cart</a>
+            <a href="#quote-pride" class="btn-outline">✨ Quote</a>
+          </div>
+          <div class="card-tools">
+            <a href="book-details.html">View Details</a>
+            <a href="products.html#report-modal">Report Issue</a>
+          </div>
         </div>
       </article>
 
-      <!-- Book 2 -->
+      <!-- Book 2: The Secret History -->
       <article class="book-card">
         <input type="checkbox" id="hw2" class="wish-input">
-        <label for="hw2" class="wish-heart" title="Wishlist"></label>
+        <label for="hw2" class="wish-heart" title="Save to Wishlist"></label>
         <div>
-          <div class="cover-frame">
-            <a href="#quote-circus" class="book-cover" style="background: radial-gradient(circle at 70% 25%, #f4d35e 0%, #1b263b 65%); color:#fff; padding:14px 10px; text-align:center;">
-              <div style="font-size:8px; color:#f4d35e; letter-spacing:1px;">MIDNIGHT CLIFF PICK</div>
-              <div style="font-family:'Playfair Display',serif; font-size:18px; font-weight:700;">THE NIGHT<br>CIRCUS</div>
-              <div style="font-size:8px; color:#cbd5e1;">ERIN MORGENSTERN</div>
+          <div class="cover-stage">
+            <a href="#quote-secret" class="published-cover" style="background:linear-gradient(180deg,#3b1d22,#1f1416); color:#e8d5b7; border:1px solid #8c6d46;">
+              <span style="font-size:7.5px; letter-spacing:1px; color:#d6b26e;">VINTAGE CONTEMPORARIES</span>
+              <span style="font-family:'Playfair Display',serif; font-size:18px; font-weight:700; line-height:1.15;">The Secret<br>History</span>
+              <span style="font-size:20px;">🕯️</span>
+              <span style="font-size:8.5px; font-weight:700;">DONNA TARTT</span>
             </a>
           </div>
-          <h3 class="book-title"><a href="#quote-circus">The Night Circus</a></h3>
-          <p class="book-author">Erin Morgenstern &bull; Starlit Fantasy</p>
-          <div class="book-price">₹460 <span>₹699</span></div>
+          <span class="genre-tag">Dark Academia &bull; Editor's Pick</span>
+          <h3 class="book-title"><a href="#quote-secret">The Secret History</a></h3>
+          <p class="book-author">Donna Tartt</p>
         </div>
-        <div class="card-btns">
-          <a href="cart.html" class="btn-primary">🛒 Add</a>
-          <a href="#quote-circus" class="btn-outline">✨ Quote</a>
+        <div>
+          <div class="book-price">₹499 <span>₹750</span></div>
+          <div class="card-actions">
+            <a href="cart.html" class="btn-primary">Add to Cart</a>
+            <a href="#quote-secret" class="btn-outline">✨ Quote</a>
+          </div>
+          <div class="card-tools">
+            <a href="book-details.html">View Details</a>
+            <a href="products.html#report-modal">Report Issue</a>
+          </div>
         </div>
       </article>
 
-      <!-- Book 3 -->
+      <!-- Book 3: The Night Circus -->
       <article class="book-card">
         <input type="checkbox" id="hw3" class="wish-input">
-        <label for="hw3" class="wish-heart" title="Wishlist"></label>
+        <label for="hw3" class="wish-heart" title="Save to Wishlist"></label>
         <div>
-          <div class="cover-frame">
-            <a href="#quote-hailmary" class="book-cover" style="background: radial-gradient(circle at 30% 25%, #c084fc 0%, #1e1b4b 70%); color:#fff; padding:14px 10px; text-align:center;">
-              <div style="font-size:8px; color:#e9d5ff; letter-spacing:1px;">GALAXY SCI-FI</div>
-              <div style="font-size:19px; font-weight:800; line-height:1.1;">PROJECT<br>HAIL MARY</div>
-              <div style="font-size:8px; color:#cbd5e1;">ANDY WEIR</div>
-Project Hail Mary
-Andy Weir • Deep Space
-₹449 ₹699
+          <div class="cover-stage">
+            <a href="#quote-circus" class="published-cover" style="background:radial-gradient(circle at 70% 25%,#e6c27a 0%,#16213e 65%); color:#ffffff; border:1px solid #d4af37;">
+              <span style="font-size:8px; color:#d6b26e; letter-spacing:1px;">MIDNIGHT EDITION</span>
+              <span style="font-family:'Playfair Display',serif; font-size:18px; font-weight:700; line-height:1.15;">The Night<br>Circus</span>
+              <span style="font-size:20px;">🌙</span>
+              <span style="font-size:8px; font-weight:700;">ERIN MORGENSTERN</span>
+            </a>
+          </div>
+          <span class="genre-tag">Fantasy &bull; Bestselling Fiction</span>
+          <h3 class="book-title"><a href="#quote-circus">The Night Circus</a></h3>
+          <p class="book-author">Erin Morgenstern</p>
+        </div>
+        <div>
+          <div class="book-price">₹460 <span>₹699</span></div>
+          <div class="card-actions">
+            <a href="cart.html" class="btn-primary">Add to Cart</a>
+            <a href="#quote-circus" class="btn-outline">✨ Quote</a>
+          </div>
+          <div class="card-tools">
+            <a href="book-details.html">View Details</a>
+            <a href="products.html#report-modal">Report Issue</a>
+          </div>
+        </div>
+      </article>
 
+      <!-- Book 4: Project Hail Mary -->
+      <article class="book-card">
+        <input type="checkbox" id="hw4" class="wish-input">
+        <label for="hw4" class="wish-heart" title="Save to Wishlist"></label>
+        <div>
+          <div class="cover-stage">
+            <a href="#quote-hailmary" class="published-cover" style="background:radial-gradient(circle at 75% 25%,#d49a35 0%,#1d1e2c 65%); color:#ffffff; border:1px solid #9d8ec7;">
+              <span style="font-size:8px; color:#d6b26e; letter-spacing:1px;">BALLANTINE SCI-FI</span>
+              <span style="font-size:18px; font-weight:800; line-height:1.15;">PROJECT<br>HAIL MARY</span>
+              <span style="font-size:20px;">☄️</span>
+              <span style="font-size:8.5px; font-weight:700;">ANDY WEIR</span>
+            </a>
+          </div>
+          <span class="genre-tag">Sci-Fi &bull; New Arrival</span>
+          <h3 class="book-title"><a href="#quote-hailmary">Project Hail Mary</a></h3>
+          <p class="book-author">Andy Weir</p>
+        </div>
+        <div>
+          <div class="book-price">₹449 <span>₹699</span></div>
+          <div class="card-actions">
+            <a href="cart.html" class="btn-primary">Add to Cart</a>
+            <a href="#quote-hailmary" class="btn-outline">✨ Quote</a>
+          </div>
+          <div class="card-tools">
+            <a href="book-details.html">View Details</a>
+            <a href="products.html#report-modal">Report Issue</a>
+          </div>
+        </div>
+      </article>
 
-🛒 Add
-✨ Quote
+    </section>
 
-PRENTICE HALL
-Clean
-Code
-Robert C. Martin
+    <!-- Curated Collections -->
+    <div class="section-header">
+      <div>
+        <h2>Curated Literary Collections</h2>
+        <p>Thoughtfully arranged shelves for every kind of reader</p>
+      </div>
+    </div>
 
+    <section class="collection-grid">
+      <div class="collection-card">
+        <span class="genre-tag">Collection 01</span>
+        <h3 style="margin:6px 0;">Hidden Gems</h3>
+        <p style="font-size:13px; color:var(--muted); margin-bottom:12px;">Quiet, unforgettable novels like <em>Norwegian Wood</em> and <em>The Little Paris Bookshop</em>.</p>
+        <a href="products.html" style="font-size:13px; font-weight:600; color:var(--burgundy);">Browse Shelf &rarr;</a>
+      </div>
+      <div class="collection-card">
+        <span class="genre-tag">Collection 02</span>
+        <h3 style="margin:6px 0;">Window-Seat Mysteries</h3>
+        <p style="font-size:13px; color:var(--muted); margin-bottom:12px;">Classic whodunits including Agatha Christie's <em>Murder on the Orient Express</em>.</p>
+        <a href="products.html" style="font-size:13px; font-weight:600; color:var(--burgundy);">Browse Shelf &rarr;</a>
+      </div>
+      <div class="collection-card">
+        <span class="genre-tag">Collection 03</span>
+        <h3 style="margin:6px 0;">Budget Reads Under ₹400</h3>
+        <p style="font-size:13px; color:var(--muted); margin-bottom:12px;">Accessible paperbacks for students without compromising edition quality.</p>
+        <a href="products.html" style="font-size:13px; font-weight:600; color:var(--burgundy);">Browse Shelf &rarr;</a>
+      </div>
+      <div class="collection-card">
+        <span class="genre-tag">Collection 04</span>
+        <h3 style="margin:6px 0;">Craft &amp; Clarity</h3>
+        <p style="font-size:13px; color:var(--muted); margin-bottom:12px;">Non-fiction essentials such as <em>Atomic Habits</em> and <em>Clean Code</em>.</p>
+        <a href="products.html" style="font-size:13px; font-weight:600; color:var(--burgundy);">Browse Shelf &rarr;</a>
+      </div>
+    </section>
 
-Clean Code
-Robert C. Martin • Engineering
-₹549 ₹899
+    <!-- Newsletter Subscription -->
+    <section class="newsletter-box">
+      <span class="genre-tag">Weekly Reading Letters</span>
+      <h2 style="font-size:28px; margin:6px 0;">Receive Curated Shelves in Your Inbox</h2>
+      <p style="font-size:14px; color:var(--muted); max-width:500px; margin:0 auto;">Seasonal reading lists, newly added editions, and literary notes delivered every Sunday morning.</p>
+      <form action="#newsletter-confirmed" method="get" class="newsletter-form">
+        <input type="email" placeholder="Enter your email address..." required aria-label="Email address">
+        <button type="submit" class="btn-primary">Subscribe</button>
+      </form>
+    </section>
 
+  </main>
 
-🛒 Add
-✨ Quote
+  <!-- Interactive Animated Quote Modals -->
+  <div id="quote-pride" class="modal">
+    <div class="modal-box">
+      <a href="#" class="modal-close">&times;</a>
+      <span class="genre-tag">🌸 Romance &bull; Regency Classic</span>
+      <h3 style="margin-top:4px;">Pride and Prejudice</h3>
+      <blockquote class="literary-quote">"There is a stubbornness about me that never can bear to be frightened at the will of others."</blockquote>
+      <p style="font-size:13px; color:var(--muted); margin-bottom:16px;">&mdash; Jane Austen (ISBN: 978-0141439518)</p>
+      <div style="display:flex; gap:10px;">
+        <a href="book-details.html" class="btn-outline">View Edition Details</a>
+        <a href="cart.html" class="btn-primary">Add to Cart &mdash; ₹299</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="quote-secret" class="modal">
+    <div class="modal-box">
+      <a href="#" class="modal-close">&times;</a>
+      <span class="genre-tag">🕯️ Dark Academia &bull; BookVerse Reflection</span>
+      <h3 style="margin-top:4px;">The Secret History</h3>
+      <blockquote class="literary-quote">"In quiet candlelit libraries, the pursuit of beauty and classical truth can become an intoxicating obsession."</blockquote>
+Use code with caution.
+— BookVerse Literary Note on Donna Tartt's Novel (ISBN: 978-1400031702)
+View Edition Details
+Add to Cart — ₹499
+
 
 ×
-🌸 Cherry Blossom Romance
-The Unexpected Hitch
-
-"Some love stories don't arrive with fireworks—they drift in quietly, like cherry blossoms landing on an open page."
-— Sarah Jane Peterson
-Add Book to Bag — ₹380
-
-×
-🌙 Starlit Fantasy
+🌙 Fantasy • BookVerse Starlit Note
 The Night Circus
+"The finest of wonders arrive unannounced after dusk, waiting beneath a canopy of silver stars."
+— Inspired by Erin Morgenstern (ISBN: 978-0307744432)
+View Edition Details
+Add to Cart — ₹460
 
-"The finest of pleasures are always the unexpected ones—stories told beneath a canopy of silver stars."
-— Erin Morgenstern
-Add Book to Bag — ₹460
 
 ×
-🌌 Galaxy Sci-Fi
+☄️ Science Fiction • BookVerse Cosmic Note
 Project Hail Mary
+"Across light-years of silence, curiosity remains the brightest signal two worlds can share."
+— Inspired by Andy Weir (ISBN: 978-0593135204)
+View Edition Details
+Add to Cart — ₹449
 
-"Human beings have a remarkable ability to turn curiosity into light across the darkest reaches of the galaxy."
-— Andy Weir
-Add Book to Bag — ₹449
-
-×
-🏛️ Software Craft
-Clean Code
-
-"Clean code always looks like it was written by someone who cares."
-— Robert C. Martin
-Add Book to Bag — ₹549
 
 ×
-✨ Classic Literature
-The Great Gatsby
+✨ BookVerse Literary Sanctuary
+Why We Read
+"A reader lives a thousand lives before he dies. The man who never reads lives only one."
+— George R. R. Martin
+Explore All Genres
 
-"So we beat on, boats against the current, borne back ceaselessly into the past."
-— F. Scott Fitzgerald
-Explore All Classics
+×
+Welcome to BookVerse Letters
+Demo confirmation: your email preference has been recorded in this browser session.
+Continue Reading
 
-© 2026 BookVerse Literary Dreamscapes • Built with Pure HTML5 & CSS3
+BookVerse
+An atmospheric digital bookstore crafted for readers who fall in love with stories before turning the first page.
+Explore
+Full Catalogue
+Book Details
+Reading Bag
+
+
+Account & Help
+Member Sign In
+Express Checkout
+Submit Feedback
+
+
+Policies
+Back to Top ↑
+Report Listing Issue
+
+
+
+© 2026 BookVerse Literary Bookstore • Pure HTML5 & CSS3 Edition
+
